@@ -1,0 +1,8 @@
+google-genai
+transformers
+datasets
+torch
+scikit-learn
+tqdm
+fastapi
+uvicorn

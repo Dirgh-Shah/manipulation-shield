@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+shield-env/
+
+# Data & models (too large for git — use Google Drive)
+data/*.jsonl
+data/*.json
+*.bin
+*.pt
+*.safetensors
+deberta-shield/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
