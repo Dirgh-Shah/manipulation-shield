@@ -28,13 +28,5 @@ python3 manipulation_shield_part1.py --mode finetune --dataset data/dataset.json
 ```
 
 ## Dataset & Model Weights
-Stored on shared Google Drive — ask team lead for access link.
+Stored on Google Drive 
 
-## Team
-| Person | Ownership |
-|---|---|
-| 1 | Dataset generation |
-| 2 | DeBERTa fine-tuning |
-| 3 | Risk accumulator + intervention engine |
-| 4 | FastAPI middleware |
-| 5 | Demo + evaluation |
