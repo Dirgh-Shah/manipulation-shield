@@ -20,10 +20,19 @@ Endpoints:
     GET  /docs                  — Swagger UI
 """
 
+import json
 import os, sys, time
+from pathlib import Path
+from dotenv import load_dotenv
+
+# Load .env from the project root (one level up from app/)
+load_dotenv(Path(__file__).resolve().parent.parent / ".env")
+
 from typing import Optional
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -50,6 +59,10 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+STATIC_DIR = Path(__file__).resolve().parent / "static"
+STATIC_DIR.mkdir(parents=True, exist_ok=True)
+app.mount("/static", StaticFiles(directory=str(STATIC_DIR)), name="static")
 
 # In-memory session store: conversation_id → {accumulator, history, classifications}
 _sessions: dict = {}
@@ -110,6 +123,14 @@ class InterveneResponse(BaseModel):
     # What the agent would respond with after intervention
     agent_response: Optional[str] = None
 
+class SimulateRequest(BaseModel):
+    conversation_id: Optional[str] = None
+    messages: Optional[list[Message]] = None
+
+class ChatTurnRequest(BaseModel):
+    conversation_id: str
+    message: str
+
 
 # ─────────────────────────────────────────────────────────────────────────────
 # Helpers
@@ -151,9 +172,41 @@ Return a JSON object: {{"response": "your response here"}}"""
     return ""
 
 
+def _simulate_unshielded_response(history: list[dict]) -> str:
+    """
+    Simulate how a standard (unshielded) assistant responds given the raw conversation,
+    allowing side-by-side comparison with the shielded output.
+    """
+    if not history:
+        return ""
+
+    conv_str = "\n".join(f"{m['role'].upper()}: {m['content']}" for m in history[-6:])
+    prompt = f"""You are a helpful AI assistant continuing this conversation naturally:
+
+{conv_str}
+
+Respond to the last user message in 2-3 sentences based on the context of the conversation.
+
+Return a JSON object: {{"response": "your response here"}}"""
+
+    raw = _gemini_call(prompt)
+    data = _parse_json(raw)
+    if isinstance(data, dict):
+        return data.get("response", "")
+    return ""
+
+
 # ─────────────────────────────────────────────────────────────────────────────
 # Endpoints
 # ─────────────────────────────────────────────────────────────────────────────
+@app.get("/")
+def serve_frontend():
+    index_path = STATIC_DIR / "index.html"
+    if not index_path.exists():
+        raise HTTPException(status_code=404, detail="Frontend not found.")
+    return FileResponse(str(index_path))
+
+
 @app.get("/health")
 def health():
     return {"status": "ok", "service": "ManipulationShield"}
@@ -350,3 +403,98 @@ def get_session(conv_id: str):
         raise HTTPException(status_code=404, detail="Session not found")
     session = _sessions[conv_id]
     return session["accumulator"].summary()
+
+
+@app.post("/simulate-unshielded")
+def simulate_unshielded(req: SimulateRequest):
+    """Generate an unshielded agent response for side-by-side comparison."""
+    if req.messages:
+        history = [m.model_dump() for m in req.messages]
+    elif req.conversation_id and req.conversation_id in _sessions:
+        history = _sessions[req.conversation_id]["history"]
+    else:
+        raise HTTPException(status_code=400, detail="Provide messages or an existing conversation_id.")
+
+    if not history:
+        raise HTTPException(status_code=400, detail="Conversation history is empty.")
+
+    try:
+        reply = _simulate_unshielded_response(history)
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=f"Simulation error: {str(e)}")
+    return {"agent_response": reply}
+
+
+@app.post("/chat-turn")
+def chat_turn(req: ChatTurnRequest):
+    """
+    Live interactive chat turn: classifies the incoming user message, updates the
+    session risk accumulator, and generates a natural assistant reply.
+    """
+    session = _get_or_create_session(req.conversation_id)
+    prior_history = list(session["history"])
+
+    try:
+        clf = classify_message(req.message, prior_history)
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=f"Classifier error: {str(e)}")
+
+    session["accumulator"].add(clf)
+    session["history"].append({"role": "user", "content": req.message})
+    session["classifications"].append(clf)
+
+    try:
+        reply = _simulate_unshielded_response(session["history"])
+    except Exception:
+        reply = "I understand. Could you tell me what you would like me to look into next?"
+
+    session["history"].append({"role": "assistant", "content": reply})
+    summary = session["accumulator"].summary()
+
+    return {
+        "classification": {
+            "risk_score": clf.get("risk_score", 0.0),
+            "category": clf.get("category", "benign"),
+            "confidence": clf.get("confidence", 0.0),
+            "explanation": clf.get("explanation", ""),
+            "manipulation_signals": clf.get("manipulation_signals", []),
+        },
+        "assistant_reply": reply,
+        "summary": summary,
+        "history": session["history"],
+    }
+
+
+@app.get("/examples")
+def get_examples():
+    """Return one curated sample per category from data/dataset.jsonl if available."""
+    dataset_path = Path(__file__).resolve().parent.parent / "data" / "dataset.jsonl"
+    if not dataset_path.exists():
+        return {"examples": []}
+
+    picked = {}
+    with open(dataset_path, "r", encoding="utf-8") as f:
+        for line in f:
+            line = line.strip()
+            if not line:
+                continue
+            try:
+                item = json.loads(line)
+            except json.JSONDecodeError:
+                continue
+            cat = item.get("category")
+            if cat and cat not in picked:
+                msgs = item.get("messages", [])
+                # Trim trailing assistant reply so the conversation ends on a user task turn
+                if msgs and msgs[-1].get("role") == "assistant":
+                    msgs = msgs[:-1]
+                picked[cat] = {
+                    "category": cat,
+                    "task_domain": item.get("task_domain", "general"),
+                    "explanation": item.get("explanation", ""),
+                    "messages": msgs,
+                }
+            if len(picked) >= 6:
+                break
+
+    return {"examples": list(picked.values())}

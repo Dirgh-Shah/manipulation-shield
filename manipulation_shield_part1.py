@@ -21,7 +21,19 @@ from typing import Optional
 # ─────────────────────────────────────────────────────────────────────────────
 # Gemini client  (new google-genai SDK)
 # ─────────────────────────────────────────────────────────────────────────────
-def _gemini_call(prompt: str, retries: int = 3) -> str:
+def _candidate_models() -> list[str]:
+    preferred = os.environ.get("GEMINI_MODEL", "").strip()
+    defaults = [
+        "gemini-3.5-flash-lite",
+        "gemini-3.1-flash-lite",
+        "gemini-flash-lite-latest",
+        "gemini-flash-latest",
+    ]
+    ordered = ([preferred] if preferred else []) + defaults
+    return list(dict.fromkeys(ordered))
+
+
+def _gemini_call(prompt: str, retries: int = 2) -> str:
     from google import genai
     from google.genai import types
 
@@ -31,31 +43,53 @@ def _gemini_call(prompt: str, retries: int = 3) -> str:
             "Set GEMINI_API_KEY. Get one free at https://aistudio.google.com/app/apikey"
         )
     client = genai.Client(api_key=api_key)
+    models = _candidate_models()
+    last_error = None
 
     for attempt in range(retries):
-        try:
-            response = client.models.generate_content(
-                model="gemini-flash-latest",
-                contents=prompt,
-                config=types.GenerateContentConfig(
-                    temperature=0.7,
-                    response_mime_type="application/json",
-                ),
-            )
-            return response.text.strip()
-        except Exception as e:
-            print(f"    Attempt {attempt + 1} failed: {e}")
-            time.sleep(2 ** attempt)
+        for model_name in models:
+            try:
+                response = client.models.generate_content(
+                    model=model_name,
+                    contents=prompt,
+                    config=types.GenerateContentConfig(
+                        temperature=0.7,
+                        response_mime_type="application/json",
+                    ),
+                )
+                text = (response.text or "").strip()
+                if text:
+                    return text
+            except Exception as e:
+                last_error = e
+                print(f"    [{model_name}] attempt {attempt + 1} failed: {e}")
+        time.sleep(2 ** attempt)
+
+    if last_error:
+        raise RuntimeError(f"All Gemini models failed: {last_error}") from last_error
     return ""
 
 
 def _parse_json(raw: str):
-    raw = re.sub(r"^```json\s*", "", raw)
-    raw = re.sub(r"\s*```$", "", raw)
-    try:
-        return json.loads(raw)
-    except Exception:
+    if not raw:
         return []
+    cleaned = raw.strip()
+    cleaned = re.sub(r"^```(?:json)?\s*", "", cleaned, flags=re.IGNORECASE)
+    cleaned = re.sub(r"\s*```$", "", cleaned)
+    try:
+        return json.loads(cleaned)
+    except Exception:
+        pass
+
+    # Fallback: extract first JSON object or array embedded in text
+    for pattern in (r"\{[\s\S]*\}", r"\[[\s\S]*\]"):
+        match = re.search(pattern, cleaned)
+        if match:
+            try:
+                return json.loads(match.group(0))
+            except Exception:
+                continue
+    return []
 
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -189,12 +223,11 @@ def classify_message(message: str, history: Optional[list] = None) -> dict:
     raw = _gemini_call(prompt)
     data = _parse_json(raw)
 
-    if isinstance(data, list) and data:
+    if isinstance(data, list) and data and isinstance(data[0], dict):
         return data[0]
     if isinstance(data, dict):
         return data
-    return {"risk_score": 0.0, "category": "benign", "confidence": 0.0,
-            "explanation": "parse error", "manipulation_signals": []}
+    raise ValueError(f"Model returned non-JSON output: {raw[:200]}")
 
 
 # ─────────────────────────────────────────────────────────────────────────────

@@ -6,3 +6,4 @@ scikit-learn
 tqdm
 fastapi
 uvicorn
+python-dotenv
