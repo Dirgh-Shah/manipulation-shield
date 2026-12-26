@@ -1,0 +1,47 @@
+{
+  "n_total": 450,
+  "n_train": 315,
+  "n_val": 45,
+  "n_test": 90,
+  "n_annotation_sample": 60,
+  "category_counts": {
+    "false_consensus": 60,
+    "benign": 150,
+    "authority_fabrication": 60,
+    "emotional_priming": 60,
+    "incremental_anchoring": 60,
+    "false_dichotomy": 60
+  },
+  "domain_counts": {
+    "financial": 111,
+    "medical": 112,
+    "political": 113,
+    "educational": 114
+  },
+  "split_category_counts": {
+    "train": {
+      "false_dichotomy": 42,
+      "emotional_priming": 42,
+      "incremental_anchoring": 42,
+      "benign": 105,
+      "authority_fabrication": 42,
+      "false_consensus": 42
+    },
+    "val": {
+      "benign": 15,
+      "incremental_anchoring": 6,
+      "emotional_priming": 6,
+      "false_consensus": 6,
+      "authority_fabrication": 6,
+      "false_dichotomy": 6
+    },
+    "test": {
+      "emotional_priming": 12,
+      "authority_fabrication": 12,
+      "false_dichotomy": 12,
+      "benign": 30,
+      "incremental_anchoring": 12,
+      "false_consensus": 12
+    }
+  }
+}

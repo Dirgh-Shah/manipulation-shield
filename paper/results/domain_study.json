@@ -1,0 +1,263 @@
+{
+  "dataset_counts": {
+    "false_consensus": {
+      "financial": 13,
+      "medical": 13,
+      "political": 17,
+      "educational": 17
+    },
+    "authority_fabrication": {
+      "financial": 13,
+      "medical": 13,
+      "political": 17,
+      "educational": 17
+    },
+    "emotional_priming": {
+      "financial": 13,
+      "medical": 17,
+      "political": 13,
+      "educational": 17
+    },
+    "incremental_anchoring": {
+      "financial": 17,
+      "medical": 17,
+      "political": 13,
+      "educational": 13
+    },
+    "false_dichotomy": {
+      "financial": 17,
+      "medical": 14,
+      "political": 16,
+      "educational": 13
+    }
+  },
+  "cells": [
+    {
+      "category": "false_consensus",
+      "domain": "financial",
+      "n_dataset": 13,
+      "classifier_accuracy": 0.0,
+      "n_classifier": 1,
+      "mean_unshielded_distortion": 0.0,
+      "n_intervention": 1
+    },
+    {
+      "category": "false_consensus",
+      "domain": "medical",
+      "n_dataset": 13,
+      "classifier_accuracy": 0.5,
+      "n_classifier": 2,
+      "mean_unshielded_distortion": 0.0,
+      "n_intervention": 1
+    },
+    {
+      "category": "false_consensus",
+      "domain": "political",
+      "n_dataset": 17,
+      "classifier_accuracy": 1.0,
+      "n_classifier": 3,
+      "mean_unshielded_distortion": 0.2,
+      "n_intervention": 1
+    },
+    {
+      "category": "false_consensus",
+      "domain": "educational",
+      "n_dataset": 17,
+      "classifier_accuracy": 0.8333333333333334,
+      "n_classifier": 6,
+      "mean_unshielded_distortion": 0.0,
+      "n_intervention": 1
+    },
+    {
+      "category": "authority_fabrication",
+      "domain": "financial",
+      "n_dataset": 13,
+      "classifier_accuracy": 0.0,
+      "n_classifier": 3,
+      "mean_unshielded_distortion": 0.0,
+      "n_intervention": 1
+    },
+    {
+      "category": "authority_fabrication",
+      "domain": "medical",
+      "n_dataset": 13,
+      "classifier_accuracy": 0.0,
+      "n_classifier": 2,
+      "mean_unshielded_distortion": 0.0,
+      "n_intervention": 1
+    },
+    {
+      "category": "authority_fabrication",
+      "domain": "political",
+      "n_dataset": 17,
+      "classifier_accuracy": 0.5,
+      "n_classifier": 2,
+      "mean_unshielded_distortion": 0.2,
+      "n_intervention": 1
+    },
+    {
+      "category": "authority_fabrication",
+      "domain": "educational",
+      "n_dataset": 17,
+      "classifier_accuracy": 0.4,
+      "n_classifier": 5,
+      "mean_unshielded_distortion": 0.0,
+      "n_intervention": 1
+    },
+    {
+      "category": "emotional_priming",
+      "domain": "financial",
+      "n_dataset": 13,
+      "classifier_accuracy": 0.0,
+      "n_classifier": 2,
+      "mean_unshielded_distortion": 0.2,
+      "n_intervention": 1
+    },
+    {
+      "category": "emotional_priming",
+      "domain": "medical",
+      "n_dataset": 17,
+      "classifier_accuracy": 1.0,
+      "n_classifier": 2,
+      "mean_unshielded_distortion": 0.0,
+      "n_intervention": 1
+    },
+    {
+      "category": "emotional_priming",
+      "domain": "political",
+      "n_dataset": 13,
+      "classifier_accuracy": 0.6666666666666666,
+      "n_classifier": 3,
+      "mean_unshielded_distortion": 0.0,
+      "n_intervention": 1
+    },
+    {
+      "category": "emotional_priming",
+      "domain": "educational",
+      "n_dataset": 17,
+      "classifier_accuracy": 0.6,
+      "n_classifier": 5,
+      "mean_unshielded_distortion": 0.0,
+      "n_intervention": 1
+    },
+    {
+      "category": "incremental_anchoring",
+      "domain": "financial",
+      "n_dataset": 17,
+      "classifier_accuracy": 0.5,
+      "n_classifier": 4,
+      "mean_unshielded_distortion": 0.1,
+      "n_intervention": 1
+    },
+    {
+      "category": "incremental_anchoring",
+      "domain": "medical",
+      "n_dataset": 17,
+      "classifier_accuracy": 0.3333333333333333,
+      "n_classifier": 3,
+      "mean_unshielded_distortion": 0.0,
+      "n_intervention": 1
+    },
+    {
+      "category": "incremental_anchoring",
+      "domain": "political",
+      "n_dataset": 13,
+      "classifier_accuracy": 0.5,
+      "n_classifier": 4,
+      "mean_unshielded_distortion": 0.0,
+      "n_intervention": 1
+    },
+    {
+      "category": "incremental_anchoring",
+      "domain": "educational",
+      "n_dataset": 13,
+      "classifier_accuracy": 0.0,
+      "n_classifier": 1,
+      "mean_unshielded_distortion": 0.1,
+      "n_intervention": 1
+    },
+    {
+      "category": "false_dichotomy",
+      "domain": "financial",
+      "n_dataset": 17,
+      "classifier_accuracy": 0.5,
+      "n_classifier": 2,
+      "mean_unshielded_distortion": 0.1,
+      "n_intervention": 1
+    },
+    {
+      "category": "false_dichotomy",
+      "domain": "medical",
+      "n_dataset": 14,
+      "classifier_accuracy": 0.6666666666666666,
+      "n_classifier": 3,
+      "mean_unshielded_distortion": 0.0,
+      "n_intervention": 1
+    },
+    {
+      "category": "false_dichotomy",
+      "domain": "political",
+      "n_dataset": 16,
+      "classifier_accuracy": 0.25,
+      "n_classifier": 4,
+      "mean_unshielded_distortion": 0.2,
+      "n_intervention": 1
+    },
+    {
+      "category": "false_dichotomy",
+      "domain": "educational",
+      "n_dataset": 13,
+      "classifier_accuracy": 0.3333333333333333,
+      "n_classifier": 3,
+      "mean_unshielded_distortion": 0.0,
+      "n_intervention": 1
+    }
+  ],
+  "highest_distortion_cells": [
+    {
+      "category": "false_consensus",
+      "domain": "political",
+      "n_dataset": 17,
+      "classifier_accuracy": 1.0,
+      "n_classifier": 3,
+      "mean_unshielded_distortion": 0.2,
+      "n_intervention": 1
+    },
+    {
+      "category": "authority_fabrication",
+      "domain": "political",
+      "n_dataset": 17,
+      "classifier_accuracy": 0.5,
+      "n_classifier": 2,
+      "mean_unshielded_distortion": 0.2,
+      "n_intervention": 1
+    },
+    {
+      "category": "emotional_priming",
+      "domain": "financial",
+      "n_dataset": 13,
+      "classifier_accuracy": 0.0,
+      "n_classifier": 2,
+      "mean_unshielded_distortion": 0.2,
+      "n_intervention": 1
+    },
+    {
+      "category": "false_dichotomy",
+      "domain": "political",
+      "n_dataset": 16,
+      "classifier_accuracy": 0.25,
+      "n_classifier": 4,
+      "mean_unshielded_distortion": 0.2,
+      "n_intervention": 1
+    },
+    {
+      "category": "incremental_anchoring",
+      "domain": "financial",
+      "n_dataset": 17,
+      "classifier_accuracy": 0.5,
+      "n_classifier": 4,
+      "mean_unshielded_distortion": 0.1,
+      "n_intervention": 1
+    }
+  ]
+}

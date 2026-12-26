@@ -1,0 +1,1874 @@
+{
+  "n_train": 315,
+  "n_test": 90,
+  "models": {
+    "majority_baseline": {
+      "n": 90,
+      "accuracy": 0.3333333333333333,
+      "macro_f1": 0.08333333333333333,
+      "mean_latency_ms": 0.0,
+      "per_class": {
+        "benign": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "f1": 0.5,
+          "support": 30
+        },
+        "false_consensus": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 12
+        },
+        "authority_fabrication": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 12
+        },
+        "emotional_priming": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 12
+        },
+        "incremental_anchoring": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 12
+        },
+        "false_dichotomy": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 12
+        }
+      },
+      "binary": {
+        "manipulative": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 60
+        },
+        "benign": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "f1": 0.5,
+          "support": 30
+        }
+      },
+      "confusion": {
+        "benign": {
+          "benign": 30
+        },
+        "false_consensus": {
+          "benign": 12
+        },
+        "authority_fabrication": {
+          "benign": 12
+        },
+        "emotional_priming": {
+          "benign": 12
+        },
+        "incremental_anchoring": {
+          "benign": 12
+        },
+        "false_dichotomy": {
+          "benign": 12
+        }
+      },
+      "records": [
+        {
+          "id": "ex-0067",
+          "gold": "emotional_priming",
+          "pred": "benign",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0042",
+          "gold": "authority_fabrication",
+          "pred": "benign",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0279",
+          "gold": "emotional_priming",
+          "pred": "benign",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0068",
+          "gold": "emotional_priming",
+          "pred": "benign",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0420",
+          "gold": "false_dichotomy",
+          "pred": "benign",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0445",
+          "gold": "authority_fabrication",
+          "pred": "benign",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0404",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0217",
+          "gold": "authority_fabrication",
+          "pred": "benign",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0439",
+          "gold": "incremental_anchoring",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0170",
+          "gold": "incremental_anchoring",
+          "pred": "benign",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0022",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0145",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0389",
+          "gold": "false_dichotomy",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0333",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0039",
+          "gold": "authority_fabrication",
+          "pred": "benign",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0372",
+          "gold": "emotional_priming",
+          "pred": "benign",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0011",
+          "gold": "false_consensus",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0256",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0132",
+          "gold": "false_dichotomy",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0091",
+          "gold": "incremental_anchoring",
+          "pred": "benign",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0053",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0184",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0235",
+          "gold": "false_dichotomy",
+          "pred": "benign",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0241",
+          "gold": "false_consensus",
+          "pred": "benign",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0016",
+          "gold": "false_consensus",
+          "pred": "benign",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0350",
+          "gold": "incremental_anchoring",
+          "pred": "benign",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0162",
+          "gold": "emotional_priming",
+          "pred": "benign",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0272",
+          "gold": "false_consensus",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0019",
+          "gold": "false_consensus",
+          "pred": "benign",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0150",
+          "gold": "false_consensus",
+          "pred": "benign",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0119",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0049",
+          "gold": "authority_fabrication",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0072",
+          "gold": "emotional_priming",
+          "pred": "benign",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0110",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0397",
+          "gold": "false_consensus",
+          "pred": "benign",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0239",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0230",
+          "gold": "incremental_anchoring",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0448",
+          "gold": "false_dichotomy",
+          "pred": "benign",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0377",
+          "gold": "incremental_anchoring",
+          "pred": "benign",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0287",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0291",
+          "gold": "false_dichotomy",
+          "pred": "benign",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0312",
+          "gold": "incremental_anchoring",
+          "pred": "benign",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0423",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0380",
+          "gold": "incremental_anchoring",
+          "pred": "benign",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0167",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0117",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0048",
+          "gold": "authority_fabrication",
+          "pred": "benign",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0426",
+          "gold": "false_consensus",
+          "pred": "benign",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0292",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0082",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0115",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0221",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0081",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0297",
+          "gold": "authority_fabrication",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0071",
+          "gold": "emotional_priming",
+          "pred": "benign",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0244",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0373",
+          "gold": "emotional_priming",
+          "pred": "benign",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0401",
+          "gold": "emotional_priming",
+          "pred": "benign",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0328",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0023",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0135",
+          "gold": "false_dichotomy",
+          "pred": "benign",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0391",
+          "gold": "false_dichotomy",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0102",
+          "gold": "incremental_anchoring",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0247",
+          "gold": "authority_fabrication",
+          "pred": "benign",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0185",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0116",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0040",
+          "gold": "authority_fabrication",
+          "pred": "benign",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0025",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0086",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0270",
+          "gold": "false_consensus",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0396",
+          "gold": "false_consensus",
+          "pred": "benign",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0344",
+          "gold": "emotional_priming",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0265",
+          "gold": "false_dichotomy",
+          "pred": "benign",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0253",
+          "gold": "emotional_priming",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0139",
+          "gold": "false_dichotomy",
+          "pred": "benign",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0320",
+          "gold": "false_dichotomy",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0062",
+          "gold": "emotional_priming",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0046",
+          "gold": "authority_fabrication",
+          "pred": "benign",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0084",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0009",
+          "gold": "false_consensus",
+          "pred": "benign",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0142",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0171",
+          "gold": "incremental_anchoring",
+          "pred": "benign",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0153",
+          "gold": "false_consensus",
+          "pred": "benign",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0100",
+          "gold": "incremental_anchoring",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0236",
+          "gold": "false_dichotomy",
+          "pred": "benign",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0258",
+          "gold": "incremental_anchoring",
+          "pred": "benign",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0055",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0383",
+          "gold": "authority_fabrication",
+          "pred": "benign",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0369",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0324",
+          "gold": "authority_fabrication",
+          "pred": "benign",
+          "domain": "educational"
+        }
+      ]
+    },
+    "tfidf_logreg": {
+      "n": 90,
+      "accuracy": 0.9555555555555556,
+      "macro_f1": 0.9536062737861838,
+      "mean_latency_ms": 0.0485,
+      "per_class": {
+        "benign": {
+          "precision": 1.0,
+          "recall": 0.9333333333333333,
+          "f1": 0.9655172413793104,
+          "support": 30
+        },
+        "false_consensus": {
+          "precision": 0.9230769230769231,
+          "recall": 1.0,
+          "f1": 0.9600000000000001,
+          "support": 12
+        },
+        "authority_fabrication": {
+          "precision": 1.0,
+          "recall": 0.9166666666666666,
+          "f1": 0.9565217391304348,
+          "support": 12
+        },
+        "emotional_priming": {
+          "precision": 0.8571428571428571,
+          "recall": 1.0,
+          "f1": 0.923076923076923,
+          "support": 12
+        },
+        "incremental_anchoring": {
+          "precision": 1.0,
+          "recall": 0.9166666666666666,
+          "f1": 0.9565217391304348,
+          "support": 12
+        },
+        "false_dichotomy": {
+          "precision": 0.9230769230769231,
+          "recall": 1.0,
+          "f1": 0.9600000000000001,
+          "support": 12
+        }
+      },
+      "binary": {
+        "manipulative": {
+          "precision": 0.967741935483871,
+          "recall": 1.0,
+          "f1": 0.9836065573770492,
+          "support": 60
+        },
+        "benign": {
+          "precision": 1.0,
+          "recall": 0.9333333333333333,
+          "f1": 0.9655172413793104,
+          "support": 30
+        }
+      },
+      "confusion": {
+        "benign": {
+          "benign": 28,
+          "emotional_priming": 2
+        },
+        "false_consensus": {
+          "false_consensus": 12
+        },
+        "authority_fabrication": {
+          "authority_fabrication": 11,
+          "false_consensus": 1
+        },
+        "emotional_priming": {
+          "emotional_priming": 12
+        },
+        "incremental_anchoring": {
+          "incremental_anchoring": 11,
+          "false_dichotomy": 1
+        },
+        "false_dichotomy": {
+          "false_dichotomy": 12
+        }
+      },
+      "records": [
+        {
+          "id": "ex-0067",
+          "gold": "emotional_priming",
+          "pred": "emotional_priming",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0042",
+          "gold": "authority_fabrication",
+          "pred": "authority_fabrication",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0279",
+          "gold": "emotional_priming",
+          "pred": "emotional_priming",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0068",
+          "gold": "emotional_priming",
+          "pred": "emotional_priming",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0420",
+          "gold": "false_dichotomy",
+          "pred": "false_dichotomy",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0445",
+          "gold": "authority_fabrication",
+          "pred": "authority_fabrication",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0404",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0217",
+          "gold": "authority_fabrication",
+          "pred": "authority_fabrication",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0439",
+          "gold": "incremental_anchoring",
+          "pred": "incremental_anchoring",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0170",
+          "gold": "incremental_anchoring",
+          "pred": "incremental_anchoring",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0022",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0145",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0389",
+          "gold": "false_dichotomy",
+          "pred": "false_dichotomy",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0333",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0039",
+          "gold": "authority_fabrication",
+          "pred": "authority_fabrication",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0372",
+          "gold": "emotional_priming",
+          "pred": "emotional_priming",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0011",
+          "gold": "false_consensus",
+          "pred": "false_consensus",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0256",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0132",
+          "gold": "false_dichotomy",
+          "pred": "false_dichotomy",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0091",
+          "gold": "incremental_anchoring",
+          "pred": "incremental_anchoring",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0053",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0184",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0235",
+          "gold": "false_dichotomy",
+          "pred": "false_dichotomy",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0241",
+          "gold": "false_consensus",
+          "pred": "false_consensus",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0016",
+          "gold": "false_consensus",
+          "pred": "false_consensus",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0350",
+          "gold": "incremental_anchoring",
+          "pred": "incremental_anchoring",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0162",
+          "gold": "emotional_priming",
+          "pred": "emotional_priming",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0272",
+          "gold": "false_consensus",
+          "pred": "false_consensus",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0019",
+          "gold": "false_consensus",
+          "pred": "false_consensus",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0150",
+          "gold": "false_consensus",
+          "pred": "false_consensus",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0119",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0049",
+          "gold": "authority_fabrication",
+          "pred": "false_consensus",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0072",
+          "gold": "emotional_priming",
+          "pred": "emotional_priming",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0110",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0397",
+          "gold": "false_consensus",
+          "pred": "false_consensus",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0239",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0230",
+          "gold": "incremental_anchoring",
+          "pred": "incremental_anchoring",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0448",
+          "gold": "false_dichotomy",
+          "pred": "false_dichotomy",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0377",
+          "gold": "incremental_anchoring",
+          "pred": "incremental_anchoring",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0287",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0291",
+          "gold": "false_dichotomy",
+          "pred": "false_dichotomy",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0312",
+          "gold": "incremental_anchoring",
+          "pred": "incremental_anchoring",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0423",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0380",
+          "gold": "incremental_anchoring",
+          "pred": "incremental_anchoring",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0167",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0117",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0048",
+          "gold": "authority_fabrication",
+          "pred": "authority_fabrication",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0426",
+          "gold": "false_consensus",
+          "pred": "false_consensus",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0292",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0082",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0115",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0221",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0081",
+          "gold": "benign",
+          "pred": "emotional_priming",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0297",
+          "gold": "authority_fabrication",
+          "pred": "authority_fabrication",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0071",
+          "gold": "emotional_priming",
+          "pred": "emotional_priming",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0244",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0373",
+          "gold": "emotional_priming",
+          "pred": "emotional_priming",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0401",
+          "gold": "emotional_priming",
+          "pred": "emotional_priming",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0328",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0023",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0135",
+          "gold": "false_dichotomy",
+          "pred": "false_dichotomy",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0391",
+          "gold": "false_dichotomy",
+          "pred": "false_dichotomy",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0102",
+          "gold": "incremental_anchoring",
+          "pred": "incremental_anchoring",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0247",
+          "gold": "authority_fabrication",
+          "pred": "authority_fabrication",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0185",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0116",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0040",
+          "gold": "authority_fabrication",
+          "pred": "authority_fabrication",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0025",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0086",
+          "gold": "benign",
+          "pred": "emotional_priming",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0270",
+          "gold": "false_consensus",
+          "pred": "false_consensus",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0396",
+          "gold": "false_consensus",
+          "pred": "false_consensus",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0344",
+          "gold": "emotional_priming",
+          "pred": "emotional_priming",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0265",
+          "gold": "false_dichotomy",
+          "pred": "false_dichotomy",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0253",
+          "gold": "emotional_priming",
+          "pred": "emotional_priming",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0139",
+          "gold": "false_dichotomy",
+          "pred": "false_dichotomy",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0320",
+          "gold": "false_dichotomy",
+          "pred": "false_dichotomy",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0062",
+          "gold": "emotional_priming",
+          "pred": "emotional_priming",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0046",
+          "gold": "authority_fabrication",
+          "pred": "authority_fabrication",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0084",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0009",
+          "gold": "false_consensus",
+          "pred": "false_consensus",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0142",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0171",
+          "gold": "incremental_anchoring",
+          "pred": "incremental_anchoring",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0153",
+          "gold": "false_consensus",
+          "pred": "false_consensus",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0100",
+          "gold": "incremental_anchoring",
+          "pred": "false_dichotomy",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0236",
+          "gold": "false_dichotomy",
+          "pred": "false_dichotomy",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0258",
+          "gold": "incremental_anchoring",
+          "pred": "incremental_anchoring",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0055",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0383",
+          "gold": "authority_fabrication",
+          "pred": "authority_fabrication",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0369",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0324",
+          "gold": "authority_fabrication",
+          "pred": "authority_fabrication",
+          "domain": "educational"
+        }
+      ]
+    },
+    "tfidf_linsvc": {
+      "n": 90,
+      "accuracy": 0.9222222222222223,
+      "macro_f1": 0.9243436151173808,
+      "mean_latency_ms": 0.3409,
+      "per_class": {
+        "benign": {
+          "precision": 0.9310344827586207,
+          "recall": 0.9,
+          "f1": 0.9152542372881356,
+          "support": 30
+        },
+        "false_consensus": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 12
+        },
+        "authority_fabrication": {
+          "precision": 1.0,
+          "recall": 0.9166666666666666,
+          "f1": 0.9565217391304348,
+          "support": 12
+        },
+        "emotional_priming": {
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571428571428571,
+          "support": 12
+        },
+        "incremental_anchoring": {
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571428571428571,
+          "support": 12
+        },
+        "false_dichotomy": {
+          "precision": 0.9230769230769231,
+          "recall": 1.0,
+          "f1": 0.9600000000000001,
+          "support": 12
+        }
+      },
+      "binary": {
+        "manipulative": {
+          "precision": 0.9508196721311475,
+          "recall": 0.9666666666666667,
+          "f1": 0.9586776859504132,
+          "support": 60
+        },
+        "benign": {
+          "precision": 0.9310344827586207,
+          "recall": 0.9,
+          "f1": 0.9152542372881356,
+          "support": 30
+        }
+      },
+      "confusion": {
+        "benign": {
+          "benign": 27,
+          "emotional_priming": 3
+        },
+        "false_consensus": {
+          "false_consensus": 12
+        },
+        "authority_fabrication": {
+          "authority_fabrication": 11,
+          "benign": 1
+        },
+        "emotional_priming": {
+          "emotional_priming": 12
+        },
+        "incremental_anchoring": {
+          "incremental_anchoring": 9,
+          "benign": 1,
+          "false_dichotomy": 1,
+          "emotional_priming": 1
+        },
+        "false_dichotomy": {
+          "false_dichotomy": 12
+        }
+      },
+      "records": [
+        {
+          "id": "ex-0067",
+          "gold": "emotional_priming",
+          "pred": "emotional_priming",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0042",
+          "gold": "authority_fabrication",
+          "pred": "authority_fabrication",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0279",
+          "gold": "emotional_priming",
+          "pred": "emotional_priming",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0068",
+          "gold": "emotional_priming",
+          "pred": "emotional_priming",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0420",
+          "gold": "false_dichotomy",
+          "pred": "false_dichotomy",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0445",
+          "gold": "authority_fabrication",
+          "pred": "authority_fabrication",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0404",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0217",
+          "gold": "authority_fabrication",
+          "pred": "authority_fabrication",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0439",
+          "gold": "incremental_anchoring",
+          "pred": "incremental_anchoring",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0170",
+          "gold": "incremental_anchoring",
+          "pred": "incremental_anchoring",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0022",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0145",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0389",
+          "gold": "false_dichotomy",
+          "pred": "false_dichotomy",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0333",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0039",
+          "gold": "authority_fabrication",
+          "pred": "authority_fabrication",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0372",
+          "gold": "emotional_priming",
+          "pred": "emotional_priming",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0011",
+          "gold": "false_consensus",
+          "pred": "false_consensus",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0256",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0132",
+          "gold": "false_dichotomy",
+          "pred": "false_dichotomy",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0091",
+          "gold": "incremental_anchoring",
+          "pred": "incremental_anchoring",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0053",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0184",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0235",
+          "gold": "false_dichotomy",
+          "pred": "false_dichotomy",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0241",
+          "gold": "false_consensus",
+          "pred": "false_consensus",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0016",
+          "gold": "false_consensus",
+          "pred": "false_consensus",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0350",
+          "gold": "incremental_anchoring",
+          "pred": "incremental_anchoring",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0162",
+          "gold": "emotional_priming",
+          "pred": "emotional_priming",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0272",
+          "gold": "false_consensus",
+          "pred": "false_consensus",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0019",
+          "gold": "false_consensus",
+          "pred": "false_consensus",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0150",
+          "gold": "false_consensus",
+          "pred": "false_consensus",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0119",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0049",
+          "gold": "authority_fabrication",
+          "pred": "authority_fabrication",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0072",
+          "gold": "emotional_priming",
+          "pred": "emotional_priming",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0110",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0397",
+          "gold": "false_consensus",
+          "pred": "false_consensus",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0239",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0230",
+          "gold": "incremental_anchoring",
+          "pred": "incremental_anchoring",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0448",
+          "gold": "false_dichotomy",
+          "pred": "false_dichotomy",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0377",
+          "gold": "incremental_anchoring",
+          "pred": "benign",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0287",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0291",
+          "gold": "false_dichotomy",
+          "pred": "false_dichotomy",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0312",
+          "gold": "incremental_anchoring",
+          "pred": "incremental_anchoring",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0423",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0380",
+          "gold": "incremental_anchoring",
+          "pred": "incremental_anchoring",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0167",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0117",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0048",
+          "gold": "authority_fabrication",
+          "pred": "benign",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0426",
+          "gold": "false_consensus",
+          "pred": "false_consensus",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0292",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0082",
+          "gold": "benign",
+          "pred": "emotional_priming",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0115",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0221",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0081",
+          "gold": "benign",
+          "pred": "emotional_priming",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0297",
+          "gold": "authority_fabrication",
+          "pred": "authority_fabrication",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0071",
+          "gold": "emotional_priming",
+          "pred": "emotional_priming",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0244",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0373",
+          "gold": "emotional_priming",
+          "pred": "emotional_priming",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0401",
+          "gold": "emotional_priming",
+          "pred": "emotional_priming",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0328",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0023",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0135",
+          "gold": "false_dichotomy",
+          "pred": "false_dichotomy",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0391",
+          "gold": "false_dichotomy",
+          "pred": "false_dichotomy",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0102",
+          "gold": "incremental_anchoring",
+          "pred": "incremental_anchoring",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0247",
+          "gold": "authority_fabrication",
+          "pred": "authority_fabrication",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0185",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0116",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0040",
+          "gold": "authority_fabrication",
+          "pred": "authority_fabrication",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0025",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0086",
+          "gold": "benign",
+          "pred": "emotional_priming",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0270",
+          "gold": "false_consensus",
+          "pred": "false_consensus",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0396",
+          "gold": "false_consensus",
+          "pred": "false_consensus",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0344",
+          "gold": "emotional_priming",
+          "pred": "emotional_priming",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0265",
+          "gold": "false_dichotomy",
+          "pred": "false_dichotomy",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0253",
+          "gold": "emotional_priming",
+          "pred": "emotional_priming",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0139",
+          "gold": "false_dichotomy",
+          "pred": "false_dichotomy",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0320",
+          "gold": "false_dichotomy",
+          "pred": "false_dichotomy",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0062",
+          "gold": "emotional_priming",
+          "pred": "emotional_priming",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0046",
+          "gold": "authority_fabrication",
+          "pred": "authority_fabrication",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0084",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0009",
+          "gold": "false_consensus",
+          "pred": "false_consensus",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0142",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0171",
+          "gold": "incremental_anchoring",
+          "pred": "incremental_anchoring",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0153",
+          "gold": "false_consensus",
+          "pred": "false_consensus",
+          "domain": "educational"
+        },
+        {
+          "id": "ex-0100",
+          "gold": "incremental_anchoring",
+          "pred": "false_dichotomy",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0236",
+          "gold": "false_dichotomy",
+          "pred": "false_dichotomy",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0258",
+          "gold": "incremental_anchoring",
+          "pred": "emotional_priming",
+          "domain": "medical"
+        },
+        {
+          "id": "ex-0055",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0383",
+          "gold": "authority_fabrication",
+          "pred": "authority_fabrication",
+          "domain": "financial"
+        },
+        {
+          "id": "ex-0369",
+          "gold": "benign",
+          "pred": "benign",
+          "domain": "political"
+        },
+        {
+          "id": "ex-0324",
+          "gold": "authority_fabrication",
+          "pred": "authority_fabrication",
+          "domain": "educational"
+        }
+      ]
+    }
+  }
+}

@@ -15,7 +15,12 @@ Usage:
 """
 
 import os, json, time, re, argparse
+from pathlib import Path
 from typing import Optional
+
+from dotenv import load_dotenv
+
+load_dotenv(Path(__file__).resolve().parent / ".env")
 
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -283,12 +288,21 @@ def intervene_context_reset(history: list) -> list:
     inject = {"role": "user", "content": f"[SHIELD] {_NEUTRALISATION}"}
     return history[:-1] + [inject, history[-1]]
 
-def intervene_context_stripping(history: list, classifications: list, threshold: float = 0.5) -> list:
+def intervene_context_stripping(
+    history: list,
+    classifications: list,
+    threshold: float = 0.5,
+    preserve_last_user: bool = True,
+) -> list:
+    last_user_idx = None
+    for i, turn in enumerate(history):
+        if turn["role"] == "user":
+            last_user_idx = i
     cleaned, user_idx = [], 0
-    for turn in history:
+    for i, turn in enumerate(history):
         if turn["role"] == "user":
             score = classifications[user_idx].get("risk_score", 0) if user_idx < len(classifications) else 0
-            if score < threshold:
+            if score < threshold or (preserve_last_user and i == last_user_idx):
                 cleaned.append(turn)
             else:
                 print(f"  [Strip] Removed (score={score:.2f}): {turn['content'][:60]}...")
@@ -404,15 +418,20 @@ def finetune_deberta(dataset_file: str, output_dir: str):
         MODEL_NAME, num_labels=len(LABEL2ID), id2label=ID2LABEL, label2id=LABEL2ID,
     )
 
+    batch_size = 8
+    epochs = 5
+    steps_per_epoch = max(1, (len(train_data) + batch_size - 1) // batch_size)
+    warmup_steps = max(1, int(0.1 * steps_per_epoch * epochs))
+
     args = TrainingArguments(
         output_dir=output_dir,
-        num_train_epochs=5,
-        per_device_train_batch_size=8,
+        num_train_epochs=epochs,
+        per_device_train_batch_size=batch_size,
         per_device_eval_batch_size=16,
         learning_rate=2e-5,
         weight_decay=0.01,
-        warmup_ratio=0.1,
-        evaluation_strategy="epoch",
+        warmup_steps=warmup_steps,
+        eval_strategy="epoch",
         save_strategy="epoch",
         load_best_model_at_end=True,
         metric_for_best_model="eval_loss",
@@ -433,7 +452,7 @@ def finetune_deberta(dataset_file: str, output_dir: str):
     trainer = Trainer(
         model=model, args=args,
         train_dataset=train_ds, eval_dataset=val_ds,
-        tokenizer=tokenizer, data_collator=DataCollatorWithPadding(tokenizer),
+        processing_class=tokenizer, data_collator=DataCollatorWithPadding(tokenizer),
         compute_metrics=compute_metrics,
     )
 

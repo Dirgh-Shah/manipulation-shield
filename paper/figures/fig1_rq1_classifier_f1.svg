@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400" font-family="Helvetica, Arial, sans-serif">
+<rect width="760" height="400" fill="#ffffff"/>
+<text x="380.0" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e293b">RQ1: Per-Class F1 Score on Held-Out Test Set</text>
+<line x1="65" y1="318.0" x2="730" y2="318.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="57" y="322.0" text-anchor="end" font-size="11" fill="#475569">0.0</text>
+<line x1="65" y1="266.8" x2="730" y2="266.8" stroke="#e2e8f0" stroke-width="1"/>
+<text x="57" y="270.8" text-anchor="end" font-size="11" fill="#475569">0.2</text>
+<line x1="65" y1="215.6" x2="730" y2="215.6" stroke="#e2e8f0" stroke-width="1"/>
+<text x="57" y="219.6" text-anchor="end" font-size="11" fill="#475569">0.4</text>
+<line x1="65" y1="164.4" x2="730" y2="164.4" stroke="#e2e8f0" stroke-width="1"/>
+<text x="57" y="168.4" text-anchor="end" font-size="11" fill="#475569">0.6</text>
+<line x1="65" y1="113.2" x2="730" y2="113.2" stroke="#e2e8f0" stroke-width="1"/>
+<text x="57" y="117.2" text-anchor="end" font-size="11" fill="#475569">0.8</text>
+<line x1="65" y1="62.0" x2="730" y2="62.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="57" y="66.0" text-anchor="end" font-size="11" fill="#475569">1.0</text>
+<line x1="65" y1="62" x2="65" y2="318" stroke="#334155" stroke-width="1.2"/>
+<line x1="65" y1="318" x2="730" y2="318" stroke="#334155" stroke-width="1.2"/>
+<rect x="78.4" y="107.6" width="26.0" height="210.4" fill="#2563eb" rx="2"/>
+<text x="91.4" y="103.6" text-anchor="middle" font-size="9" fill="#334155">0.82</text>
+<rect x="106.4" y="83.7" width="26.0" height="234.3" fill="#0f766e" rx="2"/>
+<text x="119.4" y="79.7" text-anchor="middle" font-size="9" fill="#334155">0.92</text>
+<rect x="134.4" y="70.8" width="26.0" height="247.2" fill="#d97706" rx="2"/>
+<text x="147.4" y="66.8" text-anchor="middle" font-size="9" fill="#334155">0.97</text>
+<text x="120.4" y="336" text-anchor="middle" font-size="11" fill="#1e293b">Benign</text>
+<rect x="189.2" y="133.7" width="26.0" height="184.3" fill="#2563eb" rx="2"/>
+<text x="202.2" y="129.7" text-anchor="middle" font-size="9" fill="#334155">0.72</text>
+<rect x="217.2" y="62.0" width="26.0" height="256.0" fill="#0f766e" rx="2"/>
+<text x="230.2" y="58.0" text-anchor="middle" font-size="9" fill="#334155">1.00</text>
+<rect x="245.2" y="72.2" width="26.0" height="245.8" fill="#d97706" rx="2"/>
+<text x="258.2" y="68.2" text-anchor="middle" font-size="9" fill="#334155">0.96</text>
+<text x="231.2" y="336" text-anchor="middle" font-size="11" fill="#1e293b">False Cons.</text>
+<rect x="300.1" y="215.6" width="26.0" height="102.4" fill="#2563eb" rx="2"/>
+<text x="313.1" y="211.6" text-anchor="middle" font-size="9" fill="#334155">0.40</text>
+<rect x="328.1" y="73.1" width="26.0" height="244.9" fill="#0f766e" rx="2"/>
+<text x="341.1" y="69.1" text-anchor="middle" font-size="9" fill="#334155">0.96</text>
+<rect x="356.1" y="73.1" width="26.0" height="244.9" fill="#d97706" rx="2"/>
+<text x="369.1" y="69.1" text-anchor="middle" font-size="9" fill="#334155">0.96</text>
+<text x="342.1" y="336" text-anchor="middle" font-size="11" fill="#1e293b">Auth. Fab.</text>
+<rect x="410.9" y="129.4" width="26.0" height="188.6" fill="#2563eb" rx="2"/>
+<text x="423.9" y="125.4" text-anchor="middle" font-size="9" fill="#334155">0.74</text>
+<rect x="438.9" y="98.6" width="26.0" height="219.4" fill="#0f766e" rx="2"/>
+<text x="451.9" y="94.6" text-anchor="middle" font-size="9" fill="#334155">0.86</text>
+<rect x="466.9" y="81.7" width="26.0" height="236.3" fill="#d97706" rx="2"/>
+<text x="479.9" y="77.7" text-anchor="middle" font-size="9" fill="#334155">0.92</text>
+<text x="452.9" y="336" text-anchor="middle" font-size="11" fill="#1e293b">Emot. Prim.</text>
+<rect x="521.8" y="226.6" width="26.0" height="91.4" fill="#2563eb" rx="2"/>
+<text x="534.8" y="222.6" text-anchor="middle" font-size="9" fill="#334155">0.36</text>
+<rect x="549.8" y="98.6" width="26.0" height="219.4" fill="#0f766e" rx="2"/>
+<text x="562.8" y="94.6" text-anchor="middle" font-size="9" fill="#334155">0.86</text>
+<rect x="577.8" y="73.1" width="26.0" height="244.9" fill="#d97706" rx="2"/>
+<text x="590.8" y="69.1" text-anchor="middle" font-size="9" fill="#334155">0.96</text>
+<text x="563.8" y="336" text-anchor="middle" font-size="11" fill="#1e293b">Incr. Anch.</text>
+<rect x="632.6" y="190.0" width="26.0" height="128.0" fill="#2563eb" rx="2"/>
+<text x="645.6" y="186.0" text-anchor="middle" font-size="9" fill="#334155">0.50</text>
+<rect x="660.6" y="72.2" width="26.0" height="245.8" fill="#0f766e" rx="2"/>
+<text x="673.6" y="68.2" text-anchor="middle" font-size="9" fill="#334155">0.96</text>
+<rect x="688.6" y="72.2" width="26.0" height="245.8" fill="#d97706" rx="2"/>
+<text x="701.6" y="68.2" text-anchor="middle" font-size="9" fill="#334155">0.96</text>
+<text x="674.6" y="336" text-anchor="middle" font-size="11" fill="#1e293b">False Dich.</text>
+<rect x="65" y="366" width="12" height="12" fill="#2563eb" rx="2"/>
+<text x="82" y="376" font-size="11" fill="#334155">Gemini Zero-Shot</text>
+<rect x="220" y="366" width="12" height="12" fill="#0f766e" rx="2"/>
+<text x="237" y="376" font-size="11" fill="#334155">TF-IDF + LinearSVC</text>
+<rect x="375" y="366" width="12" height="12" fill="#d97706" rx="2"/>
+<text x="392" y="376" font-size="11" fill="#334155">TF-IDF + LogReg</text>
+</svg>

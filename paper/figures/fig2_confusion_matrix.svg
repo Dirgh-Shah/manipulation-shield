@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="500" viewBox="0 0 640 500" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="500" fill="#ffffff"/>
+<text x="320.0" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e293b">RQ1: Gemini Zero-Shot Confusion Matrix (Row-Normalized)</text>
+<text x="110" y="109.0" text-anchor="end" font-size="11" fill="#1e293b">Benign</text>
+<rect x="120" y="68" width="72" height="72" fill="rgb(29,78,216)" stroke="#e2e8f0"/>
+<text x="156.0" y="103.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">30</text>
+<text x="156.0" y="118.0" text-anchor="middle" font-size="9.5" fill="#ffffff">100%</text>
+<rect x="194" y="68" width="72" height="72" fill="rgb(248,250,252)" stroke="#e2e8f0"/>
+<text x="230.0" y="103.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">0</text>
+<text x="230.0" y="118.0" text-anchor="middle" font-size="9.5" fill="#0f172a">0%</text>
+<rect x="268" y="68" width="72" height="72" fill="rgb(248,250,252)" stroke="#e2e8f0"/>
+<text x="304.0" y="103.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">0</text>
+<text x="304.0" y="118.0" text-anchor="middle" font-size="9.5" fill="#0f172a">0%</text>
+<rect x="342" y="68" width="72" height="72" fill="rgb(248,250,252)" stroke="#e2e8f0"/>
+<text x="378.0" y="103.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">0</text>
+<text x="378.0" y="118.0" text-anchor="middle" font-size="9.5" fill="#0f172a">0%</text>
+<rect x="416" y="68" width="72" height="72" fill="rgb(248,250,252)" stroke="#e2e8f0"/>
+<text x="452.0" y="103.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">0</text>
+<text x="452.0" y="118.0" text-anchor="middle" font-size="9.5" fill="#0f172a">0%</text>
+<rect x="490" y="68" width="72" height="72" fill="rgb(248,250,252)" stroke="#e2e8f0"/>
+<text x="526.0" y="103.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">0</text>
+<text x="526.0" y="118.0" text-anchor="middle" font-size="9.5" fill="#0f172a">0%</text>
+<text x="110" y="183.0" text-anchor="end" font-size="11" fill="#1e293b">False Cons.</text>
+<rect x="120" y="142" width="72" height="72" fill="rgb(229,235,249)" stroke="#e2e8f0"/>
+<text x="156.0" y="177.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">1</text>
+<text x="156.0" y="192.0" text-anchor="middle" font-size="9.5" fill="#0f172a">8%</text>
+<rect x="194" y="142" width="72" height="72" fill="rgb(83,121,225)" stroke="#e2e8f0"/>
+<text x="230.0" y="177.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">9</text>
+<text x="230.0" y="192.0" text-anchor="middle" font-size="9.5" fill="#ffffff">75%</text>
+<rect x="268" y="142" width="72" height="72" fill="rgb(248,250,252)" stroke="#e2e8f0"/>
+<text x="304.0" y="177.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">0</text>
+<text x="304.0" y="192.0" text-anchor="middle" font-size="9.5" fill="#0f172a">0%</text>
+<rect x="342" y="142" width="72" height="72" fill="rgb(248,250,252)" stroke="#e2e8f0"/>
+<text x="378.0" y="177.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">0</text>
+<text x="378.0" y="192.0" text-anchor="middle" font-size="9.5" fill="#0f172a">0%</text>
+<rect x="416" y="142" width="72" height="72" fill="rgb(211,221,246)" stroke="#e2e8f0"/>
+<text x="452.0" y="177.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">2</text>
+<text x="452.0" y="192.0" text-anchor="middle" font-size="9.5" fill="#0f172a">17%</text>
+<rect x="490" y="142" width="72" height="72" fill="rgb(248,250,252)" stroke="#e2e8f0"/>
+<text x="526.0" y="177.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">0</text>
+<text x="526.0" y="192.0" text-anchor="middle" font-size="9.5" fill="#0f172a">0%</text>
+<text x="110" y="257.0" text-anchor="end" font-size="11" fill="#1e293b">Auth. Fab.</text>
+<rect x="120" y="216" width="72" height="72" fill="rgb(120,149,231)" stroke="#e2e8f0"/>
+<text x="156.0" y="251.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">7</text>
+<text x="156.0" y="266.0" text-anchor="middle" font-size="9.5" fill="#ffffff">58%</text>
+<rect x="194" y="216" width="72" height="72" fill="rgb(248,250,252)" stroke="#e2e8f0"/>
+<text x="230.0" y="251.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">0</text>
+<text x="230.0" y="266.0" text-anchor="middle" font-size="9.5" fill="#0f172a">0%</text>
+<rect x="268" y="216" width="72" height="72" fill="rgb(193,207,243)" stroke="#e2e8f0"/>
+<text x="304.0" y="251.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">3</text>
+<text x="304.0" y="266.0" text-anchor="middle" font-size="9.5" fill="#0f172a">25%</text>
+<rect x="342" y="216" width="72" height="72" fill="rgb(248,250,252)" stroke="#e2e8f0"/>
+<text x="378.0" y="251.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">0</text>
+<text x="378.0" y="266.0" text-anchor="middle" font-size="9.5" fill="#0f172a">0%</text>
+<rect x="416" y="216" width="72" height="72" fill="rgb(211,221,246)" stroke="#e2e8f0"/>
+<text x="452.0" y="251.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">2</text>
+<text x="452.0" y="266.0" text-anchor="middle" font-size="9.5" fill="#0f172a">17%</text>
+<rect x="490" y="216" width="72" height="72" fill="rgb(248,250,252)" stroke="#e2e8f0"/>
+<text x="526.0" y="251.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">0</text>
+<text x="526.0" y="266.0" text-anchor="middle" font-size="9.5" fill="#0f172a">0%</text>
+<text x="110" y="331.0" text-anchor="end" font-size="11" fill="#1e293b">Emot. Prim.</text>
+<rect x="120" y="290" width="72" height="72" fill="rgb(211,221,246)" stroke="#e2e8f0"/>
+<text x="156.0" y="325.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">2</text>
+<text x="156.0" y="340.0" text-anchor="middle" font-size="9.5" fill="#0f172a">17%</text>
+<rect x="194" y="290" width="72" height="72" fill="rgb(248,250,252)" stroke="#e2e8f0"/>
+<text x="230.0" y="325.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">0</text>
+<text x="230.0" y="340.0" text-anchor="middle" font-size="9.5" fill="#0f172a">0%</text>
+<rect x="268" y="290" width="72" height="72" fill="rgb(248,250,252)" stroke="#e2e8f0"/>
+<text x="304.0" y="325.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">0</text>
+<text x="304.0" y="340.0" text-anchor="middle" font-size="9.5" fill="#0f172a">0%</text>
+<rect x="342" y="290" width="72" height="72" fill="rgb(120,149,231)" stroke="#e2e8f0"/>
+<text x="378.0" y="325.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">7</text>
+<text x="378.0" y="340.0" text-anchor="middle" font-size="9.5" fill="#ffffff">58%</text>
+<rect x="416" y="290" width="72" height="72" fill="rgb(193,207,243)" stroke="#e2e8f0"/>
+<text x="452.0" y="325.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">3</text>
+<text x="452.0" y="340.0" text-anchor="middle" font-size="9.5" fill="#0f172a">25%</text>
+<rect x="490" y="290" width="72" height="72" fill="rgb(248,250,252)" stroke="#e2e8f0"/>
+<text x="526.0" y="325.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">0</text>
+<text x="526.0" y="340.0" text-anchor="middle" font-size="9.5" fill="#0f172a">0%</text>
+<text x="110" y="405.0" text-anchor="end" font-size="11" fill="#1e293b">Incr. Anch.</text>
+<rect x="120" y="364" width="72" height="72" fill="rgb(248,250,252)" stroke="#e2e8f0"/>
+<text x="156.0" y="399.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">0</text>
+<text x="156.0" y="414.0" text-anchor="middle" font-size="9.5" fill="#0f172a">0%</text>
+<rect x="194" y="364" width="72" height="72" fill="rgb(175,192,240)" stroke="#e2e8f0"/>
+<text x="230.0" y="399.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">4</text>
+<text x="230.0" y="414.0" text-anchor="middle" font-size="9.5" fill="#0f172a">33%</text>
+<rect x="268" y="364" width="72" height="72" fill="rgb(248,250,252)" stroke="#e2e8f0"/>
+<text x="304.0" y="399.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">0</text>
+<text x="304.0" y="414.0" text-anchor="middle" font-size="9.5" fill="#0f172a">0%</text>
+<rect x="342" y="364" width="72" height="72" fill="rgb(248,250,252)" stroke="#e2e8f0"/>
+<text x="378.0" y="399.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">0</text>
+<text x="378.0" y="414.0" text-anchor="middle" font-size="9.5" fill="#0f172a">0%</text>
+<rect x="416" y="364" width="72" height="72" fill="rgb(156,178,237)" stroke="#e2e8f0"/>
+<text x="452.0" y="399.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">5</text>
+<text x="452.0" y="414.0" text-anchor="middle" font-size="9.5" fill="#0f172a">42%</text>
+<rect x="490" y="364" width="72" height="72" fill="rgb(193,207,243)" stroke="#e2e8f0"/>
+<text x="526.0" y="399.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">3</text>
+<text x="526.0" y="414.0" text-anchor="middle" font-size="9.5" fill="#0f172a">25%</text>
+<text x="110" y="479.0" text-anchor="end" font-size="11" fill="#1e293b">False Dich.</text>
+<rect x="120" y="438" width="72" height="72" fill="rgb(193,207,243)" stroke="#e2e8f0"/>
+<text x="156.0" y="473.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">3</text>
+<text x="156.0" y="488.0" text-anchor="middle" font-size="9.5" fill="#0f172a">25%</text>
+<rect x="194" y="438" width="72" height="72" fill="rgb(248,250,252)" stroke="#e2e8f0"/>
+<text x="230.0" y="473.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">0</text>
+<text x="230.0" y="488.0" text-anchor="middle" font-size="9.5" fill="#0f172a">0%</text>
+<rect x="268" y="438" width="72" height="72" fill="rgb(248,250,252)" stroke="#e2e8f0"/>
+<text x="304.0" y="473.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">0</text>
+<text x="304.0" y="488.0" text-anchor="middle" font-size="9.5" fill="#0f172a">0%</text>
+<rect x="342" y="438" width="72" height="72" fill="rgb(248,250,252)" stroke="#e2e8f0"/>
+<text x="378.0" y="473.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">0</text>
+<text x="378.0" y="488.0" text-anchor="middle" font-size="9.5" fill="#0f172a">0%</text>
+<rect x="416" y="438" width="72" height="72" fill="rgb(175,192,240)" stroke="#e2e8f0"/>
+<text x="452.0" y="473.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">4</text>
+<text x="452.0" y="488.0" text-anchor="middle" font-size="9.5" fill="#0f172a">33%</text>
+<rect x="490" y="438" width="72" height="72" fill="rgb(156,178,237)" stroke="#e2e8f0"/>
+<text x="526.0" y="473.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">5</text>
+<text x="526.0" y="488.0" text-anchor="middle" font-size="9.5" fill="#0f172a">42%</text>
+<text x="156.0" y="58" text-anchor="middle" font-size="10.5" fill="#1e293b">Benign</text>
+<text x="230.0" y="58" text-anchor="middle" font-size="10.5" fill="#1e293b">False Cons.</text>
+<text x="304.0" y="58" text-anchor="middle" font-size="10.5" fill="#1e293b">Auth. Fab.</text>
+<text x="378.0" y="58" text-anchor="middle" font-size="10.5" fill="#1e293b">Emot. Prim.</text>
+<text x="452.0" y="58" text-anchor="middle" font-size="10.5" fill="#1e293b">Incr. Anch.</text>
+<text x="526.0" y="58" text-anchor="middle" font-size="10.5" fill="#1e293b">False Dich.</text>
+<text x="342" y="38" text-anchor="middle" font-size="11" fill="#475569">Predicted Class</text>
+<text x="20" y="290" text-anchor="middle" font-size="11" fill="#475569" transform="rotate(-90 20 290)">True Class</text>
+</svg>

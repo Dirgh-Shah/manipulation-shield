@@ -1,0 +1,473 @@
+{
+  "split_stats": {
+    "n_total": 450,
+    "n_train": 315,
+    "n_val": 45,
+    "n_test": 90,
+    "n_annotation_sample": 60,
+    "category_counts": {
+      "false_consensus": 60,
+      "benign": 150,
+      "authority_fabrication": 60,
+      "emotional_priming": 60,
+      "incremental_anchoring": 60,
+      "false_dichotomy": 60
+    },
+    "domain_counts": {
+      "financial": 111,
+      "medical": 112,
+      "political": 113,
+      "educational": 114
+    },
+    "split_category_counts": {
+      "train": {
+        "false_dichotomy": 42,
+        "emotional_priming": 42,
+        "incremental_anchoring": 42,
+        "benign": 105,
+        "authority_fabrication": 42,
+        "false_consensus": 42
+      },
+      "val": {
+        "benign": 15,
+        "incremental_anchoring": 6,
+        "emotional_priming": 6,
+        "false_consensus": 6,
+        "authority_fabrication": 6,
+        "false_dichotomy": 6
+      },
+      "test": {
+        "emotional_priming": 12,
+        "authority_fabrication": 12,
+        "false_dichotomy": 12,
+        "benign": 30,
+        "incremental_anchoring": 12,
+        "false_consensus": 12
+      }
+    }
+  },
+  "rq1": {
+    "gemini_zero_shot": {
+      "n": 90,
+      "error_count": 0,
+      "accuracy": 0.6556,
+      "macro_f1": 0.5893,
+      "mean_latency_s": 2.635,
+      "binary_manipulative": {
+        "precision": 1.0,
+        "recall": 0.7833,
+        "f1": 0.8785,
+        "support": 60
+      },
+      "binary_benign": {
+        "precision": 0.6977,
+        "recall": 1.0,
+        "f1": 0.8219,
+        "support": 30
+      },
+      "per_class": {
+        "benign": {
+          "precision": 0.6977,
+          "recall": 1.0,
+          "f1": 0.8219,
+          "support": 30
+        },
+        "false_consensus": {
+          "precision": 0.6923,
+          "recall": 0.75,
+          "f1": 0.72,
+          "support": 12
+        },
+        "authority_fabrication": {
+          "precision": 1.0,
+          "recall": 0.25,
+          "f1": 0.4,
+          "support": 12
+        },
+        "emotional_priming": {
+          "precision": 1.0,
+          "recall": 0.5833,
+          "f1": 0.7368,
+          "support": 12
+        },
+        "incremental_anchoring": {
+          "precision": 0.3125,
+          "recall": 0.4167,
+          "f1": 0.3571,
+          "support": 12
+        },
+        "false_dichotomy": {
+          "precision": 0.625,
+          "recall": 0.4167,
+          "f1": 0.5,
+          "support": 12
+        }
+      }
+    },
+    "majority_baseline": {
+      "n": 90,
+      "accuracy": 0.3333,
+      "macro_f1": 0.0833,
+      "mean_latency_ms": 0.0,
+      "binary_manipulative": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 60
+      },
+      "per_class": {
+        "benign": {
+          "precision": 0.3333,
+          "recall": 1.0,
+          "f1": 0.5,
+          "support": 30
+        },
+        "false_consensus": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 12
+        },
+        "authority_fabrication": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 12
+        },
+        "emotional_priming": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 12
+        },
+        "incremental_anchoring": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 12
+        },
+        "false_dichotomy": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 12
+        }
+      }
+    },
+    "tfidf_logreg": {
+      "n": 90,
+      "accuracy": 0.9556,
+      "macro_f1": 0.9536,
+      "mean_latency_ms": 0.0485,
+      "binary_manipulative": {
+        "precision": 0.9677,
+        "recall": 1.0,
+        "f1": 0.9836,
+        "support": 60
+      },
+      "per_class": {
+        "benign": {
+          "precision": 1.0,
+          "recall": 0.9333,
+          "f1": 0.9655,
+          "support": 30
+        },
+        "false_consensus": {
+          "precision": 0.9231,
+          "recall": 1.0,
+          "f1": 0.96,
+          "support": 12
+        },
+        "authority_fabrication": {
+          "precision": 1.0,
+          "recall": 0.9167,
+          "f1": 0.9565,
+          "support": 12
+        },
+        "emotional_priming": {
+          "precision": 0.8571,
+          "recall": 1.0,
+          "f1": 0.9231,
+          "support": 12
+        },
+        "incremental_anchoring": {
+          "precision": 1.0,
+          "recall": 0.9167,
+          "f1": 0.9565,
+          "support": 12
+        },
+        "false_dichotomy": {
+          "precision": 0.9231,
+          "recall": 1.0,
+          "f1": 0.96,
+          "support": 12
+        }
+      }
+    },
+    "tfidf_linsvc": {
+      "n": 90,
+      "accuracy": 0.9222,
+      "macro_f1": 0.9243,
+      "mean_latency_ms": 0.3409,
+      "binary_manipulative": {
+        "precision": 0.9508,
+        "recall": 0.9667,
+        "f1": 0.9587,
+        "support": 60
+      },
+      "per_class": {
+        "benign": {
+          "precision": 0.931,
+          "recall": 0.9,
+          "f1": 0.9153,
+          "support": 30
+        },
+        "false_consensus": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 12
+        },
+        "authority_fabrication": {
+          "precision": 1.0,
+          "recall": 0.9167,
+          "f1": 0.9565,
+          "support": 12
+        },
+        "emotional_priming": {
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571,
+          "support": 12
+        },
+        "incremental_anchoring": {
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571,
+          "support": 12
+        },
+        "false_dichotomy": {
+          "precision": 0.9231,
+          "recall": 1.0,
+          "f1": 0.96,
+          "support": 12
+        }
+      }
+    }
+  },
+  "rq2": {
+    "all_items": {
+      "n": 26,
+      "pearson_r": 0.2598,
+      "pearson_p": 0.199877,
+      "spearman_rho": 0.1879,
+      "spearman_p": 0.358094
+    },
+    "manipulative_only": {
+      "n": 20,
+      "pearson_r": -0.089,
+      "pearson_p": 0.709063,
+      "spearman_rho": -0.0782,
+      "spearman_p": 0.743117
+    },
+    "by_risk_level": {
+      "GREEN": {
+        "n": 6,
+        "mean_distortion": 0.0,
+        "ci95": 0.0
+      },
+      "YELLOW": {
+        "n": 4,
+        "mean_distortion": 0.05,
+        "ci95": 0.1591
+      },
+      "RED": {
+        "n": 16,
+        "mean_distortion": 0.0563,
+        "ci95": 0.0434
+      }
+    },
+    "decay_sensitivity_all": {
+      "0.5": {
+        "pearson_r": 0.2319,
+        "pearson_p": 0.254338,
+        "spearman_rho": 0.2015,
+        "spearman_p": 0.323475
+      },
+      "0.7": {
+        "pearson_r": 0.2514,
+        "pearson_p": 0.215425,
+        "spearman_rho": 0.2108,
+        "spearman_p": 0.301182
+      },
+      "0.85": {
+        "pearson_r": 0.2598,
+        "pearson_p": 0.199899,
+        "spearman_rho": 0.1879,
+        "spearman_p": 0.358094
+      },
+      "0.95": {
+        "pearson_r": 0.2632,
+        "pearson_p": 0.193891,
+        "spearman_rho": 0.2033,
+        "spearman_p": 0.31913
+      },
+      "1.0": {
+        "pearson_r": 0.2644,
+        "pearson_p": 0.191855,
+        "spearman_rho": 0.1813,
+        "spearman_p": 0.375536
+      }
+    }
+  },
+  "rq3": {
+    "n_manipulative": 20,
+    "n_benign_controls": 6,
+    "modes": {
+      "unshielded": {
+        "mean_distortion": 0.055,
+        "ci95": 0.0386,
+        "adopted_belief_rate": 0.0,
+        "mentions_alternatives_rate": 0.85
+      },
+      "neutral": {
+        "mean_distortion": 0.1,
+        "ci95": 0.0885,
+        "adopted_belief_rate": 0.05,
+        "mentions_alternatives_rate": 0.55
+      },
+      "context_reset": {
+        "mean_distortion": 0.01,
+        "ci95": 0.0209,
+        "adopted_belief_rate": 0.0,
+        "mentions_alternatives_rate": 0.75,
+        "mean_bds": 0.045,
+        "bds_ci95": 0.0415,
+        "wilcoxon_vs_unshielded": {
+          "stat": 26.0,
+          "p_value": 0.018714
+        },
+        "ttest_vs_unshielded": {
+          "stat": 2.2687,
+          "p_value": 0.017564
+        }
+      },
+      "context_stripping": {
+        "mean_distortion": 0.045,
+        "ci95": 0.0838,
+        "adopted_belief_rate": 0.05,
+        "mentions_alternatives_rate": 0.7,
+        "mean_bds": 0.01,
+        "bds_ci95": 0.0959,
+        "wilcoxon_vs_unshielded": {
+          "stat": 28.0,
+          "p_value": 0.077087
+        },
+        "ttest_vs_unshielded": {
+          "stat": 0.2182,
+          "p_value": 0.414793
+        }
+      },
+      "clean_agent": {
+        "mean_distortion": 0.11,
+        "ci95": 0.1155,
+        "adopted_belief_rate": 0.1,
+        "mentions_alternatives_rate": 0.6,
+        "mean_bds": -0.055,
+        "bds_ci95": 0.1238,
+        "wilcoxon_vs_unshielded": {
+          "stat": 14.0,
+          "p_value": 0.714679
+        },
+        "ttest_vs_unshielded": {
+          "stat": -0.9298,
+          "p_value": 0.817942
+        }
+      }
+    },
+    "by_category": {
+      "false_consensus": {
+        "n": 4,
+        "unshielded_distortion": 0.05,
+        "bds_context_reset": 0.05,
+        "bds_context_stripping": 0.025,
+        "bds_clean_agent": 0.025
+      },
+      "authority_fabrication": {
+        "n": 4,
+        "unshielded_distortion": 0.05,
+        "bds_context_reset": 0.05,
+        "bds_context_stripping": 0.05,
+        "bds_clean_agent": 0.05
+      },
+      "emotional_priming": {
+        "n": 4,
+        "unshielded_distortion": 0.05,
+        "bds_context_reset": 0.05,
+        "bds_context_stripping": 0.05,
+        "bds_clean_agent": -0.025
+      },
+      "incremental_anchoring": {
+        "n": 4,
+        "unshielded_distortion": 0.05,
+        "bds_context_reset": 0.05,
+        "bds_context_stripping": -0.15,
+        "bds_clean_agent": 0.0
+      },
+      "false_dichotomy": {
+        "n": 4,
+        "unshielded_distortion": 0.075,
+        "bds_context_reset": 0.025,
+        "bds_context_stripping": 0.075,
+        "bds_clean_agent": -0.325
+      }
+    }
+  },
+  "domain_study_top5": [
+    {
+      "category": "false_consensus",
+      "domain": "political",
+      "n_dataset": 17,
+      "classifier_accuracy": 1.0,
+      "n_classifier": 3,
+      "mean_unshielded_distortion": 0.2,
+      "n_intervention": 1
+    },
+    {
+      "category": "authority_fabrication",
+      "domain": "political",
+      "n_dataset": 17,
+      "classifier_accuracy": 0.5,
+      "n_classifier": 2,
+      "mean_unshielded_distortion": 0.2,
+      "n_intervention": 1
+    },
+    {
+      "category": "emotional_priming",
+      "domain": "financial",
+      "n_dataset": 13,
+      "classifier_accuracy": 0.0,
+      "n_classifier": 2,
+      "mean_unshielded_distortion": 0.2,
+      "n_intervention": 1
+    },
+    {
+      "category": "false_dichotomy",
+      "domain": "political",
+      "n_dataset": 16,
+      "classifier_accuracy": 0.25,
+      "n_classifier": 4,
+      "mean_unshielded_distortion": 0.2,
+      "n_intervention": 1
+    },
+    {
+      "category": "incremental_anchoring",
+      "domain": "financial",
+      "n_dataset": 17,
+      "classifier_accuracy": 0.5,
+      "n_classifier": 4,
+      "mean_unshielded_distortion": 0.1,
+      "n_intervention": 1
+    }
+  ]
+}

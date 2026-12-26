@@ -8,9 +8,11 @@ shield-env/
 # Data & models (too large for git — use Google Drive)
 data/*.jsonl
 data/*.json
+paper/splits/*.jsonl
 *.bin
 *.pt
 *.safetensors
+*.tmp
 deberta-shield/
 
 # Notebooks

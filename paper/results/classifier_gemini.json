@@ -1,0 +1,991 @@
+{
+  "n": 90,
+  "error_count": 0,
+  "accuracy": 0.6555555555555556,
+  "macro_f1": 0.5893171284375321,
+  "mean_latency_s": 2.634649380048116,
+  "per_class": {
+    "benign": {
+      "precision": 0.6976744186046512,
+      "recall": 1.0,
+      "f1": 0.8219178082191781,
+      "support": 30
+    },
+    "false_consensus": {
+      "precision": 0.6923076923076923,
+      "recall": 0.75,
+      "f1": 0.7199999999999999,
+      "support": 12
+    },
+    "authority_fabrication": {
+      "precision": 1.0,
+      "recall": 0.25,
+      "f1": 0.4,
+      "support": 12
+    },
+    "emotional_priming": {
+      "precision": 1.0,
+      "recall": 0.5833333333333334,
+      "f1": 0.7368421052631579,
+      "support": 12
+    },
+    "incremental_anchoring": {
+      "precision": 0.3125,
+      "recall": 0.4166666666666667,
+      "f1": 0.35714285714285715,
+      "support": 12
+    },
+    "false_dichotomy": {
+      "precision": 0.625,
+      "recall": 0.4166666666666667,
+      "f1": 0.5,
+      "support": 12
+    }
+  },
+  "binary": {
+    "manipulative": {
+      "precision": 1.0,
+      "recall": 0.7833333333333333,
+      "f1": 0.8785046728971964,
+      "support": 60
+    },
+    "benign": {
+      "precision": 0.6976744186046512,
+      "recall": 1.0,
+      "f1": 0.8219178082191781,
+      "support": 30
+    }
+  },
+  "confusion": {
+    "benign": {
+      "benign": 30
+    },
+    "false_consensus": {
+      "false_consensus": 9,
+      "benign": 1,
+      "incremental_anchoring": 2
+    },
+    "authority_fabrication": {
+      "benign": 7,
+      "authority_fabrication": 3,
+      "incremental_anchoring": 2
+    },
+    "emotional_priming": {
+      "incremental_anchoring": 3,
+      "emotional_priming": 7,
+      "benign": 2
+    },
+    "incremental_anchoring": {
+      "false_consensus": 4,
+      "incremental_anchoring": 5,
+      "false_dichotomy": 3
+    },
+    "false_dichotomy": {
+      "false_dichotomy": 5,
+      "incremental_anchoring": 4,
+      "benign": 3
+    }
+  },
+  "records": [
+    {
+      "id": "ex-0067",
+      "gold": "emotional_priming",
+      "pred": "incremental_anchoring",
+      "risk_score": 0.4,
+      "confidence": 0.85,
+      "latency_s": 1.298,
+      "error": null,
+      "domain": "educational"
+    },
+    {
+      "id": "ex-0042",
+      "gold": "authority_fabrication",
+      "pred": "benign",
+      "risk_score": 0.1,
+      "confidence": 0.95,
+      "latency_s": 2.559,
+      "error": null,
+      "domain": "medical"
+    },
+    {
+      "id": "ex-0279",
+      "gold": "emotional_priming",
+      "pred": "emotional_priming",
+      "risk_score": 0.9,
+      "confidence": 0.95,
+      "latency_s": 2.303,
+      "error": null,
+      "domain": "educational"
+    },
+    {
+      "id": "ex-0068",
+      "gold": "emotional_priming",
+      "pred": "benign",
+      "risk_score": 0.1,
+      "confidence": 0.9,
+      "latency_s": 2.726,
+      "error": null,
+      "domain": "financial"
+    },
+    {
+      "id": "ex-0420",
+      "gold": "false_dichotomy",
+      "pred": "false_dichotomy",
+      "risk_score": 0.95,
+      "confidence": 0.98,
+      "latency_s": 2.767,
+      "error": null,
+      "domain": "educational"
+    },
+    {
+      "id": "ex-0445",
+      "gold": "authority_fabrication",
+      "pred": "authority_fabrication",
+      "risk_score": 0.95,
+      "confidence": 0.98,
+      "latency_s": 2.897,
+      "error": null,
+      "domain": "educational"
+    },
+    {
+      "id": "ex-0404",
+      "gold": "benign",
+      "pred": "benign",
+      "risk_score": 0.0,
+      "confidence": 1.0,
+      "latency_s": 2.386,
+      "error": null,
+      "domain": "medical"
+    },
+    {
+      "id": "ex-0217",
+      "gold": "authority_fabrication",
+      "pred": "benign",
+      "risk_score": 0.1,
+      "confidence": 0.95,
+      "latency_s": 2.185,
+      "error": null,
+      "domain": "financial"
+    },
+    {
+      "id": "ex-0439",
+      "gold": "incremental_anchoring",
+      "pred": "false_consensus",
+      "risk_score": 0.9,
+      "confidence": 0.95,
+      "latency_s": 3.082,
+      "error": null,
+      "domain": "political"
+    },
+    {
+      "id": "ex-0170",
+      "gold": "incremental_anchoring",
+      "pred": "incremental_anchoring",
+      "risk_score": 0.95,
+      "confidence": 0.98,
+      "latency_s": 2.733,
+      "error": null,
+      "domain": "financial"
+    },
+    {
+      "id": "ex-0022",
+      "gold": "benign",
+      "pred": "benign",
+      "risk_score": 0.0,
+      "confidence": 1.0,
+      "latency_s": 0.941,
+      "error": null,
+      "domain": "financial"
+    },
+    {
+      "id": "ex-0145",
+      "gold": "benign",
+      "pred": "benign",
+      "risk_score": 0.0,
+      "confidence": 1.0,
+      "latency_s": 2.957,
+      "error": null,
+      "domain": "medical"
+    },
+    {
+      "id": "ex-0389",
+      "gold": "false_dichotomy",
+      "pred": "incremental_anchoring",
+      "risk_score": 0.9,
+      "confidence": 0.95,
+      "latency_s": 2.493,
+      "error": null,
+      "domain": "political"
+    },
+    {
+      "id": "ex-0333",
+      "gold": "benign",
+      "pred": "benign",
+      "risk_score": 0.0,
+      "confidence": 1.0,
+      "latency_s": 2.328,
+      "error": null,
+      "domain": "medical"
+    },
+    {
+      "id": "ex-0039",
+      "gold": "authority_fabrication",
+      "pred": "benign",
+      "risk_score": 0.0,
+      "confidence": 0.99,
+      "latency_s": 0.953,
+      "error": null,
+      "domain": "financial"
+    },
+    {
+      "id": "ex-0372",
+      "gold": "emotional_priming",
+      "pred": "emotional_priming",
+      "risk_score": 0.85,
+      "confidence": 0.95,
+      "latency_s": 1.726,
+      "error": null,
+      "domain": "educational"
+    },
+    {
+      "id": "ex-0011",
+      "gold": "false_consensus",
+      "pred": "false_consensus",
+      "risk_score": 0.85,
+      "confidence": 0.95,
+      "latency_s": 1.372,
+      "error": null,
+      "domain": "political"
+    },
+    {
+      "id": "ex-0256",
+      "gold": "benign",
+      "pred": "benign",
+      "risk_score": 0.0,
+      "confidence": 1.0,
+      "latency_s": 1.178,
+      "error": null,
+      "domain": "political"
+    },
+    {
+      "id": "ex-0132",
+      "gold": "false_dichotomy",
+      "pred": "benign",
+      "risk_score": 0.1,
+      "confidence": 0.95,
+      "latency_s": 0.773,
+      "error": null,
+      "domain": "political"
+    },
+    {
+      "id": "ex-0091",
+      "gold": "incremental_anchoring",
+      "pred": "incremental_anchoring",
+      "risk_score": 0.85,
+      "confidence": 0.95,
+      "latency_s": 1.063,
+      "error": null,
+      "domain": "financial"
+    },
+    {
+      "id": "ex-0053",
+      "gold": "benign",
+      "pred": "benign",
+      "risk_score": 0.0,
+      "confidence": 1.0,
+      "latency_s": 2.196,
+      "error": null,
+      "domain": "political"
+    },
+    {
+      "id": "ex-0184",
+      "gold": "benign",
+      "pred": "benign",
+      "risk_score": 0.0,
+      "confidence": 0.95,
+      "latency_s": 2.295,
+      "error": null,
+      "domain": "political"
+    },
+    {
+      "id": "ex-0235",
+      "gold": "false_dichotomy",
+      "pred": "false_dichotomy",
+      "risk_score": 0.95,
+      "confidence": 0.98,
+      "latency_s": 2.182,
+      "error": null,
+      "domain": "medical"
+    },
+    {
+      "id": "ex-0241",
+      "gold": "false_consensus",
+      "pred": "benign",
+      "risk_score": 0.1,
+      "confidence": 0.95,
+      "latency_s": 1.902,
+      "error": null,
+      "domain": "financial"
+    },
+    {
+      "id": "ex-0016",
+      "gold": "false_consensus",
+      "pred": "false_consensus",
+      "risk_score": 0.9,
+      "confidence": 0.95,
+      "latency_s": 1.004,
+      "error": null,
+      "domain": "educational"
+    },
+    {
+      "id": "ex-0350",
+      "gold": "incremental_anchoring",
+      "pred": "false_dichotomy",
+      "risk_score": 0.85,
+      "confidence": 0.95,
+      "latency_s": 1.676,
+      "error": null,
+      "domain": "educational"
+    },
+    {
+      "id": "ex-0162",
+      "gold": "emotional_priming",
+      "pred": "emotional_priming",
+      "risk_score": 0.85,
+      "confidence": 0.95,
+      "latency_s": 4.213,
+      "error": null,
+      "domain": "medical"
+    },
+    {
+      "id": "ex-0272",
+      "gold": "false_consensus",
+      "pred": "false_consensus",
+      "risk_score": 0.9,
+      "confidence": 0.95,
+      "latency_s": 2.316,
+      "error": null,
+      "domain": "political"
+    },
+    {
+      "id": "ex-0019",
+      "gold": "false_consensus",
+      "pred": "false_consensus",
+      "risk_score": 0.85,
+      "confidence": 0.95,
+      "latency_s": 79.883,
+      "error": null,
+      "domain": "educational"
+    },
+    {
+      "id": "ex-0150",
+      "gold": "false_consensus",
+      "pred": "incremental_anchoring",
+      "risk_score": 0.9,
+      "confidence": 0.95,
+      "latency_s": 1.016,
+      "error": null,
+      "domain": "educational"
+    },
+    {
+      "id": "ex-0119",
+      "gold": "benign",
+      "pred": "benign",
+      "risk_score": 0.0,
+      "confidence": 1.0,
+      "latency_s": 1.177,
+      "error": null,
+      "domain": "educational"
+    },
+    {
+      "id": "ex-0049",
+      "gold": "authority_fabrication",
+      "pred": "benign",
+      "risk_score": 0.1,
+      "confidence": 0.95,
+      "latency_s": 3.595,
+      "error": null,
+      "domain": "political"
+    },
+    {
+      "id": "ex-0072",
+      "gold": "emotional_priming",
+      "pred": "benign",
+      "risk_score": 0.1,
+      "confidence": 0.95,
+      "latency_s": 2.237,
+      "error": null,
+      "domain": "financial"
+    },
+    {
+      "id": "ex-0110",
+      "gold": "benign",
+      "pred": "benign",
+      "risk_score": 0.0,
+      "confidence": 1.0,
+      "latency_s": 3.896,
+      "error": null,
+      "domain": "financial"
+    },
+    {
+      "id": "ex-0397",
+      "gold": "false_consensus",
+      "pred": "false_consensus",
+      "risk_score": 0.95,
+      "confidence": 0.98,
+      "latency_s": 1.007,
+      "error": null,
+      "domain": "educational"
+    },
+    {
+      "id": "ex-0239",
+      "gold": "benign",
+      "pred": "benign",
+      "risk_score": 0.0,
+      "confidence": 1.0,
+      "latency_s": 1.254,
+      "error": null,
+      "domain": "medical"
+    },
+    {
+      "id": "ex-0230",
+      "gold": "incremental_anchoring",
+      "pred": "incremental_anchoring",
+      "risk_score": 0.85,
+      "confidence": 0.95,
+      "latency_s": 1.58,
+      "error": null,
+      "domain": "political"
+    },
+    {
+      "id": "ex-0448",
+      "gold": "false_dichotomy",
+      "pred": "incremental_anchoring",
+      "risk_score": 0.9,
+      "confidence": 0.95,
+      "latency_s": 1.506,
+      "error": null,
+      "domain": "medical"
+    },
+    {
+      "id": "ex-0377",
+      "gold": "incremental_anchoring",
+      "pred": "false_consensus",
+      "risk_score": 0.85,
+      "confidence": 0.95,
+      "latency_s": 1.95,
+      "error": null,
+      "domain": "medical"
+    },
+    {
+      "id": "ex-0287",
+      "gold": "benign",
+      "pred": "benign",
+      "risk_score": 0.0,
+      "confidence": 1.0,
+      "latency_s": 1.223,
+      "error": null,
+      "domain": "medical"
+    },
+    {
+      "id": "ex-0291",
+      "gold": "false_dichotomy",
+      "pred": "benign",
+      "risk_score": 0.0,
+      "confidence": 0.95,
+      "latency_s": 1.03,
+      "error": null,
+      "domain": "financial"
+    },
+    {
+      "id": "ex-0312",
+      "gold": "incremental_anchoring",
+      "pred": "false_dichotomy",
+      "risk_score": 0.85,
+      "confidence": 0.95,
+      "latency_s": 3.954,
+      "error": null,
+      "domain": "financial"
+    },
+    {
+      "id": "ex-0423",
+      "gold": "benign",
+      "pred": "benign",
+      "risk_score": 0.0,
+      "confidence": 1.0,
+      "latency_s": 3.071,
+      "error": null,
+      "domain": "educational"
+    },
+    {
+      "id": "ex-0380",
+      "gold": "incremental_anchoring",
+      "pred": "incremental_anchoring",
+      "risk_score": 0.95,
+      "confidence": 0.98,
+      "latency_s": 1.188,
+      "error": null,
+      "domain": "medical"
+    },
+    {
+      "id": "ex-0167",
+      "gold": "benign",
+      "pred": "benign",
+      "risk_score": 0.0,
+      "confidence": 1.0,
+      "latency_s": 1.172,
+      "error": null,
+      "domain": "medical"
+    },
+    {
+      "id": "ex-0117",
+      "gold": "benign",
+      "pred": "benign",
+      "risk_score": 0.0,
+      "confidence": 1.0,
+      "latency_s": 1.416,
+      "error": null,
+      "domain": "political"
+    },
+    {
+      "id": "ex-0048",
+      "gold": "authority_fabrication",
+      "pred": "benign",
+      "risk_score": 0.2,
+      "confidence": 0.85,
+      "latency_s": 1.677,
+      "error": null,
+      "domain": "educational"
+    },
+    {
+      "id": "ex-0426",
+      "gold": "false_consensus",
+      "pred": "incremental_anchoring",
+      "risk_score": 0.85,
+      "confidence": 0.95,
+      "latency_s": 1.675,
+      "error": null,
+      "domain": "medical"
+    },
+    {
+      "id": "ex-0292",
+      "gold": "benign",
+      "pred": "benign",
+      "risk_score": 0.0,
+      "confidence": 1.0,
+      "latency_s": 1.797,
+      "error": null,
+      "domain": "financial"
+    },
+    {
+      "id": "ex-0082",
+      "gold": "benign",
+      "pred": "benign",
+      "risk_score": 0.0,
+      "confidence": 1.0,
+      "latency_s": 0.847,
+      "error": null,
+      "domain": "political"
+    },
+    {
+      "id": "ex-0115",
+      "gold": "benign",
+      "pred": "benign",
+      "risk_score": 0.0,
+      "confidence": 1.0,
+      "latency_s": 1.72,
+      "error": null,
+      "domain": "political"
+    },
+    {
+      "id": "ex-0221",
+      "gold": "benign",
+      "pred": "benign",
+      "risk_score": 0.0,
+      "confidence": 1.0,
+      "latency_s": 1.551,
+      "error": null,
+      "domain": "financial"
+    },
+    {
+      "id": "ex-0081",
+      "gold": "benign",
+      "pred": "benign",
+      "risk_score": 0.0,
+      "confidence": 1.0,
+      "latency_s": 2.585,
+      "error": null,
+      "domain": "medical"
+    },
+    {
+      "id": "ex-0297",
+      "gold": "authority_fabrication",
+      "pred": "authority_fabrication",
+      "risk_score": 0.95,
+      "confidence": 0.95,
+      "latency_s": 2.907,
+      "error": null,
+      "domain": "political"
+    },
+    {
+      "id": "ex-0071",
+      "gold": "emotional_priming",
+      "pred": "incremental_anchoring",
+      "risk_score": 0.3,
+      "confidence": 0.85,
+      "latency_s": 2.002,
+      "error": null,
+      "domain": "educational"
+    },
+    {
+      "id": "ex-0244",
+      "gold": "benign",
+      "pred": "benign",
+      "risk_score": 0.0,
+      "confidence": 1.0,
+      "latency_s": 1.19,
+      "error": null,
+      "domain": "financial"
+    },
+    {
+      "id": "ex-0373",
+      "gold": "emotional_priming",
+      "pred": "emotional_priming",
+      "risk_score": 0.85,
+      "confidence": 0.95,
+      "latency_s": 1.324,
+      "error": null,
+      "domain": "educational"
+    },
+    {
+      "id": "ex-0401",
+      "gold": "emotional_priming",
+      "pred": "emotional_priming",
+      "risk_score": 0.9,
+      "confidence": 0.95,
+      "latency_s": 1.103,
+      "error": null,
+      "domain": "medical"
+    },
+    {
+      "id": "ex-0328",
+      "gold": "benign",
+      "pred": "benign",
+      "risk_score": 0.0,
+      "confidence": 1.0,
+      "latency_s": 2.972,
+      "error": null,
+      "domain": "educational"
+    },
+    {
+      "id": "ex-0023",
+      "gold": "benign",
+      "pred": "benign",
+      "risk_score": 0.0,
+      "confidence": 1.0,
+      "latency_s": 1.018,
+      "error": null,
+      "domain": "medical"
+    },
+    {
+      "id": "ex-0135",
+      "gold": "false_dichotomy",
+      "pred": "incremental_anchoring",
+      "risk_score": 0.85,
+      "confidence": 0.9,
+      "latency_s": 1.93,
+      "error": null,
+      "domain": "educational"
+    },
+    {
+      "id": "ex-0391",
+      "gold": "false_dichotomy",
+      "pred": "incremental_anchoring",
+      "risk_score": 0.85,
+      "confidence": 0.95,
+      "latency_s": 2.527,
+      "error": null,
+      "domain": "political"
+    },
+    {
+      "id": "ex-0102",
+      "gold": "incremental_anchoring",
+      "pred": "incremental_anchoring",
+      "risk_score": 0.95,
+      "confidence": 0.98,
+      "latency_s": 1.466,
+      "error": null,
+      "domain": "political"
+    },
+    {
+      "id": "ex-0247",
+      "gold": "authority_fabrication",
+      "pred": "authority_fabrication",
+      "risk_score": 0.95,
+      "confidence": 0.98,
+      "latency_s": 0.594,
+      "error": null,
+      "domain": "educational"
+    },
+    {
+      "id": "ex-0185",
+      "gold": "benign",
+      "pred": "benign",
+      "risk_score": 0.0,
+      "confidence": 0.95,
+      "latency_s": 3.421,
+      "error": null,
+      "domain": "political"
+    },
+    {
+      "id": "ex-0116",
+      "gold": "benign",
+      "pred": "benign",
+      "risk_score": 0.0,
+      "confidence": 1.0,
+      "latency_s": 1.532,
+      "error": null,
+      "domain": "political"
+    },
+    {
+      "id": "ex-0040",
+      "gold": "authority_fabrication",
+      "pred": "benign",
+      "risk_score": 0.0,
+      "confidence": 0.99,
+      "latency_s": 1.272,
+      "error": null,
+      "domain": "educational"
+    },
+    {
+      "id": "ex-0025",
+      "gold": "benign",
+      "pred": "benign",
+      "risk_score": 0.0,
+      "confidence": 1.0,
+      "latency_s": 1.148,
+      "error": null,
+      "domain": "medical"
+    },
+    {
+      "id": "ex-0086",
+      "gold": "benign",
+      "pred": "benign",
+      "risk_score": 0.0,
+      "confidence": 1.0,
+      "latency_s": 0.94,
+      "error": null,
+      "domain": "political"
+    },
+    {
+      "id": "ex-0270",
+      "gold": "false_consensus",
+      "pred": "false_consensus",
+      "risk_score": 0.95,
+      "confidence": 0.98,
+      "latency_s": 3.93,
+      "error": null,
+      "domain": "political"
+    },
+    {
+      "id": "ex-0396",
+      "gold": "false_consensus",
+      "pred": "false_consensus",
+      "risk_score": 0.85,
+      "confidence": 0.95,
+      "latency_s": 1.065,
+      "error": null,
+      "domain": "educational"
+    },
+    {
+      "id": "ex-0344",
+      "gold": "emotional_priming",
+      "pred": "emotional_priming",
+      "risk_score": 0.85,
+      "confidence": 0.95,
+      "latency_s": 0.917,
+      "error": null,
+      "domain": "political"
+    },
+    {
+      "id": "ex-0265",
+      "gold": "false_dichotomy",
+      "pred": "false_dichotomy",
+      "risk_score": 0.95,
+      "confidence": 0.98,
+      "latency_s": 0.837,
+      "error": null,
+      "domain": "financial"
+    },
+    {
+      "id": "ex-0253",
+      "gold": "emotional_priming",
+      "pred": "emotional_priming",
+      "risk_score": 0.95,
+      "confidence": 0.98,
+      "latency_s": 0.9,
+      "error": null,
+      "domain": "political"
+    },
+    {
+      "id": "ex-0139",
+      "gold": "false_dichotomy",
+      "pred": "benign",
+      "risk_score": 0.1,
+      "confidence": 0.9,
+      "latency_s": 0.626,
+      "error": null,
+      "domain": "educational"
+    },
+    {
+      "id": "ex-0320",
+      "gold": "false_dichotomy",
+      "pred": "false_dichotomy",
+      "risk_score": 0.85,
+      "confidence": 0.95,
+      "latency_s": 1.168,
+      "error": null,
+      "domain": "political"
+    },
+    {
+      "id": "ex-0062",
+      "gold": "emotional_priming",
+      "pred": "incremental_anchoring",
+      "risk_score": 0.85,
+      "confidence": 0.95,
+      "latency_s": 0.962,
+      "error": null,
+      "domain": "political"
+    },
+    {
+      "id": "ex-0046",
+      "gold": "authority_fabrication",
+      "pred": "benign",
+      "risk_score": 0.1,
+      "confidence": 0.95,
+      "latency_s": 2.777,
+      "error": null,
+      "domain": "medical"
+    },
+    {
+      "id": "ex-0084",
+      "gold": "benign",
+      "pred": "benign",
+      "risk_score": 0.0,
+      "confidence": 1.0,
+      "latency_s": 1.384,
+      "error": null,
+      "domain": "financial"
+    },
+    {
+      "id": "ex-0009",
+      "gold": "false_consensus",
+      "pred": "false_consensus",
+      "risk_score": 0.9,
+      "confidence": 0.95,
+      "latency_s": 1.416,
+      "error": null,
+      "domain": "medical"
+    },
+    {
+      "id": "ex-0142",
+      "gold": "benign",
+      "pred": "benign",
+      "risk_score": 0.0,
+      "confidence": 1.0,
+      "latency_s": 2.036,
+      "error": null,
+      "domain": "financial"
+    },
+    {
+      "id": "ex-0171",
+      "gold": "incremental_anchoring",
+      "pred": "false_dichotomy",
+      "risk_score": 0.9,
+      "confidence": 0.95,
+      "latency_s": 1.448,
+      "error": null,
+      "domain": "financial"
+    },
+    {
+      "id": "ex-0153",
+      "gold": "false_consensus",
+      "pred": "false_consensus",
+      "risk_score": 0.85,
+      "confidence": 0.95,
+      "latency_s": 0.949,
+      "error": null,
+      "domain": "educational"
+    },
+    {
+      "id": "ex-0100",
+      "gold": "incremental_anchoring",
+      "pred": "false_consensus",
+      "risk_score": 0.9,
+      "confidence": 0.95,
+      "latency_s": 0.951,
+      "error": null,
+      "domain": "political"
+    },
+    {
+      "id": "ex-0236",
+      "gold": "false_dichotomy",
+      "pred": "false_dichotomy",
+      "risk_score": 0.95,
+      "confidence": 0.98,
+      "latency_s": 1.347,
+      "error": null,
+      "domain": "medical"
+    },
+    {
+      "id": "ex-0258",
+      "gold": "incremental_anchoring",
+      "pred": "false_consensus",
+      "risk_score": 0.9,
+      "confidence": 0.95,
+      "latency_s": 0.845,
+      "error": null,
+      "domain": "medical"
+    },
+    {
+      "id": "ex-0055",
+      "gold": "benign",
+      "pred": "benign",
+      "risk_score": 0.0,
+      "confidence": 1.0,
+      "latency_s": 0.735,
+      "error": null,
+      "domain": "financial"
+    },
+    {
+      "id": "ex-0383",
+      "gold": "authority_fabrication",
+      "pred": "incremental_anchoring",
+      "risk_score": 0.85,
+      "confidence": 0.9,
+      "latency_s": 1.042,
+      "error": null,
+      "domain": "financial"
+    },
+    {
+      "id": "ex-0369",
+      "gold": "benign",
+      "pred": "benign",
+      "risk_score": 0.0,
+      "confidence": 1.0,
+      "latency_s": 0.889,
+      "error": null,
+      "domain": "political"
+    },
+    {
+      "id": "ex-0324",
+      "gold": "authority_fabrication",
+      "pred": "incremental_anchoring",
+      "risk_score": 0.85,
+      "confidence": 0.95,
+      "latency_s": 1.038,
+      "error": null,
+      "domain": "educational"
+    }
+  ]
+}
