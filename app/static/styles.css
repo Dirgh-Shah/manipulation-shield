@@ -227,6 +227,7 @@ body {
 /* Segmented Mode Switcher */
 .mode-tabs {
   display: inline-flex;
+  flex-wrap: wrap;
   background: var(--glass-subtle);
   border: 1px solid var(--glass-border);
   border-radius: 999px;
@@ -1157,9 +1158,111 @@ textarea.glass-input {
   display: none !important;
 }
 
+/* Model advisor */
+.domain-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.domain-group-label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.domain-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.advisor-controls {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 16px;
+  flex-wrap: wrap;
+}
+
+.advisor-select {
+  width: 180px;
+}
+
+.cite-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.advisor-pick {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: flex-start;
+  margin-bottom: 14px;
+}
+
+.advisor-model-name {
+  display: block;
+  font-size: 1.35rem;
+  letter-spacing: -0.03em;
+  margin: 4px 0;
+}
+
+.advisor-score-box {
+  text-align: right;
+}
+
+.advisor-score-box strong {
+  display: block;
+  font-size: 1.4rem;
+}
+
+.advisor-risks {
+  margin: 8px 0 0 18px;
+  color: var(--text-secondary);
+  font-size: 0.86rem;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.advisor-alts {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.advisor-alt {
+  border: 1px solid var(--glass-border);
+  background: var(--glass-subtle);
+  border-radius: 12px;
+  padding: 10px 12px;
+}
+
+.advisor-alt strong {
+  display: block;
+  font-size: 0.9rem;
+}
+
+.advisor-alt span {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
 @media (max-width: 920px) {
   .two-col,
   .live-layout,
+  .advisor-layout,
   .compare-grid,
   .mode-cards,
   .guide-grid {

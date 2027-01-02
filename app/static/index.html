@@ -34,6 +34,7 @@
         <button class="tab-btn active" data-tab="quick" role="tab" aria-selected="true">Quick Check</button>
         <button class="tab-btn" data-tab="conversation" role="tab" aria-selected="false">Conversation Shield</button>
         <button class="tab-btn" data-tab="live" role="tab" aria-selected="false">Live Chat</button>
+        <button class="tab-btn" data-tab="advisor" role="tab" aria-selected="false">Model Advisor</button>
       </nav>
 
       <div class="topbar-actions">
@@ -349,6 +350,98 @@
             <div class="live-history-section">
               <div class="muted-label">Latest Turn Signals</div>
               <div id="live-latest-signals" class="empty-inline">No messages yet.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 4: MODEL ADVISOR -->
+      <section id="tab-advisor" class="tab-panel">
+        <div class="two-col advisor-layout">
+          <div class="glass-panel card">
+            <div class="section-head">
+              <div>
+                <h2>Choose a domain</h2>
+                <p class="subtext">Pick the field you will ask about. The advisor ranks LLMs for that risk profile.</p>
+              </div>
+            </div>
+
+            <div id="domain-groups" class="domain-groups"></div>
+
+            <label for="advisor-task" class="field-label" style="margin-top:18px;">What do you want the LLM to do?</label>
+            <textarea
+              id="advisor-task"
+              class="glass-input"
+              rows="3"
+              placeholder="Example: Compare evidence for a new migraine drug against current first-line options."
+            ></textarea>
+
+            <div class="advisor-controls">
+              <div>
+                <label for="advisor-stakes" class="field-label">Stakes</label>
+                <select id="advisor-stakes" class="glass-select advisor-select">
+                  <option value="">Domain default</option>
+                  <option value="low">Low</option>
+                  <option value="medium">Medium</option>
+                  <option value="high">High</option>
+                </select>
+              </div>
+              <label class="cite-toggle">
+                <input id="advisor-cite" type="checkbox" />
+                Require citations
+              </label>
+            </div>
+
+            <div class="card-footer">
+              <span class="hint-text">No model is immune. The shield stays required.</span>
+              <button id="advisor-btn" class="primary-btn" type="button">
+                <span class="btn-label">Suggest an LLM</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="glass-panel card">
+            <div class="section-head">
+              <div>
+                <h2>Recommended LLM</h2>
+                <p class="subtext">Ranked for this domain, then wrapped with ManipulationShield.</p>
+              </div>
+              <span id="advisor-stakes-badge" class="level-badge neutral">Waiting</span>
+            </div>
+
+            <div id="advisor-empty" class="empty-state">
+              Select a domain and click <strong>Suggest an LLM</strong>.
+            </div>
+
+            <div id="advisor-result" class="hidden">
+              <div class="advisor-pick">
+                <div>
+                  <div class="muted-label">Talk to</div>
+                  <strong id="advisor-model-name" class="advisor-model-name">—</strong>
+                  <div id="advisor-model-meta" class="hint-text"></div>
+                </div>
+                <div class="advisor-score-box">
+                  <span class="muted-label">Fit score</span>
+                  <strong id="advisor-score">—</strong>
+                </div>
+              </div>
+
+              <p id="advisor-headline" class="explanation-text"></p>
+              <p id="advisor-why" class="subtext"></p>
+
+              <div class="info-banner" id="advisor-shield-rule"></div>
+
+              <div class="muted-label" style="margin-top:16px;">How to talk to it</div>
+              <p id="advisor-how" class="subtext"></p>
+
+              <div class="muted-label" style="margin-top:16px;">Persuasion risks in this domain</div>
+              <ul id="advisor-risks" class="advisor-risks"></ul>
+
+              <div class="muted-label" style="margin-top:16px;">Alternatives</div>
+              <div id="advisor-alts" class="advisor-alts"></div>
+
+              <p id="advisor-disclaimer" class="hint-text" style="margin-top:14px;"></p>
+              <p id="advisor-heuristic" class="hint-text"></p>
             </div>
           </div>
         </div>

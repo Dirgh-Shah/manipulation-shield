@@ -18,6 +18,9 @@ Endpoints:
     GET  /session/{conv_id}     — get current risk summary for a conversation
     GET  /health                — health check
     GET  /docs                  — Swagger UI
+    GET  /domains               — selectable task domains
+    GET  /models                — candidate LLM catalog
+    POST /recommend-llm         — suggest an LLM for a domain, with shield required
 """
 
 import json
@@ -43,6 +46,7 @@ from manipulation_shield_part1 import (
     intervene_clean_agent,
     _gemini_call, _parse_json, _CLF_PROMPT
 )
+from app.advisor import list_domains, list_models, recommend as recommend_llm
 
 # ─────────────────────────────────────────────────────────────────────────────
 # App
@@ -130,6 +134,13 @@ class SimulateRequest(BaseModel):
 class ChatTurnRequest(BaseModel):
     conversation_id: str
     message: str
+
+class RecommendRequest(BaseModel):
+    domain: str
+    task: Optional[str] = ""
+    stakes: Optional[str] = None
+    needs_citations: Optional[bool] = None
+    use_agent: Optional[bool] = True
 
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -498,3 +509,40 @@ def get_examples():
                 break
 
     return {"examples": list(picked.values())}
+
+
+@app.get("/domains")
+def get_domains():
+    """Return selectable task domains for the model advisor."""
+    return {"domains": list_domains()}
+
+
+@app.get("/models")
+def get_models():
+    """Return the candidate LLM catalog used by the advisor."""
+    return {"models": list_models()}
+
+
+@app.post("/recommend-llm")
+def recommend_model(req: RecommendRequest):
+    """
+    Suggest an LLM for the selected domain.
+
+    Ranking uses transparent heuristics. The Gemini advisor writes the
+    explanation when available. Every result still requires ManipulationShield.
+    """
+    try:
+        return recommend_llm(
+            domain_id=req.domain,
+            task=req.task or "",
+            stakes=req.stakes,
+            needs_citations=req.needs_citations,
+            use_agent=bool(req.use_agent),
+        )
+    except KeyError:
+        raise HTTPException(
+            status_code=400,
+            detail=f"Unknown domain '{req.domain}'. Call GET /domains for valid ids.",
+        )
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=f"Advisor error: {str(e)}")

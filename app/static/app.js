@@ -39,6 +39,7 @@
 
   let liveConvId = `live-${Date.now()}`;
   let liveTurnsCount = 0;
+  let selectedDomain = "pharma";
 
   // Helpers
   const $ = (sel) => document.querySelector(sel);
@@ -620,8 +621,131 @@
     });
   });
 
+  // ── TAB 4: MODEL ADVISOR ──────────────────────────────────────────────────
+  function renderDomainGroups(domains) {
+    const wrap = $("#domain-groups");
+    wrap.replaceChildren();
+    const groups = {};
+    domains.forEach((d) => {
+      groups[d.group] = groups[d.group] || [];
+      groups[d.group].push(d);
+    });
+
+    Object.entries(groups).forEach(([group, items]) => {
+      const block = document.createElement("div");
+      const label = document.createElement("div");
+      label.className = "domain-group-label";
+      label.textContent = group;
+      const grid = document.createElement("div");
+      grid.className = "domain-grid";
+
+      items.forEach((d) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = `chip-btn domain-chip${d.id === selectedDomain ? " active" : ""}`;
+        btn.dataset.domain = d.id;
+        btn.title = d.summary;
+        btn.textContent = d.label;
+        btn.addEventListener("click", () => {
+          selectedDomain = d.id;
+          $$(".domain-chip").forEach((c) => c.classList.toggle("active", c.dataset.domain === d.id));
+          if ($("#advisor-cite") && d.id) {
+            $("#advisor-cite").checked = ["pharma", "healthcare", "mental_health", "finance", "legal", "politics", "science", "journalism", "hr", "cybersecurity"].includes(d.id);
+          }
+        });
+        grid.appendChild(btn);
+      });
+
+      block.append(label, grid);
+      wrap.appendChild(block);
+    });
+  }
+
+  async function loadAdvisorDomains() {
+    try {
+      const data = await apiJson("/domains");
+      renderDomainGroups(data.domains || []);
+      $("#advisor-cite").checked = true;
+    } catch {
+      renderDomainGroups([
+        { id: "pharma", label: "Pharma", group: "Health", summary: "Drug evidence" },
+        { id: "technology", label: "Tech / Software", group: "Industry", summary: "Engineering" },
+        { id: "finance", label: "Finance", group: "Industry", summary: "Markets" },
+        { id: "healthcare", label: "Healthcare", group: "Health", summary: "Clinical" },
+      ]);
+    }
+  }
+
+  $("#advisor-btn")?.addEventListener("click", async () => {
+    const btn = $("#advisor-btn");
+    const label = btn.querySelector(".btn-label");
+    btn.disabled = true;
+    label.textContent = "Asking advisor...";
+
+    try {
+      const stakes = $("#advisor-stakes").value || null;
+      const data = await apiJson("/recommend-llm", {
+        method: "POST",
+        body: JSON.stringify({
+          domain: selectedDomain,
+          task: $("#advisor-task").value.trim(),
+          stakes,
+          needs_citations: $("#advisor-cite").checked,
+          use_agent: true,
+        }),
+      });
+
+      $("#advisor-empty").classList.add("hidden");
+      $("#advisor-result").classList.remove("hidden");
+
+      const rec = data.recommended || {};
+      $("#advisor-model-name").textContent = rec.name || "—";
+      $("#advisor-model-meta").textContent = `${rec.provider || ""} · ${rec.access || ""}`;
+      $("#advisor-score").textContent = rec.score != null ? Number(rec.score).toFixed(2) : "—";
+
+      const badge = $("#advisor-stakes-badge");
+      badge.className = `level-badge ${data.stakes === "high" ? "red" : data.stakes === "medium" ? "yellow" : "green"}`;
+      badge.textContent = `${(data.stakes || "medium").toUpperCase()} STAKES`;
+
+      const narrative = data.narrative || {};
+      $("#advisor-headline").textContent = narrative.headline || "";
+      $("#advisor-why").textContent = narrative.why || rec.notes || "";
+      $("#advisor-how").textContent = narrative.how_to_talk || "";
+      $("#advisor-shield-rule").textContent = data.shield_rule || "";
+      $("#advisor-disclaimer").textContent = data.domain?.disclaimer || "";
+      $("#advisor-heuristic").textContent = data.heuristic_notice || "";
+
+      const risks = $("#advisor-risks");
+      risks.replaceChildren();
+      (data.domain?.persuasion_risks || []).forEach((r) => {
+        const li = document.createElement("li");
+        li.textContent = r;
+        risks.appendChild(li);
+      });
+
+      const alts = $("#advisor-alts");
+      alts.replaceChildren();
+      (data.alternatives || []).forEach((a) => {
+        const row = document.createElement("div");
+        row.className = "advisor-alt";
+        const name = document.createElement("strong");
+        name.textContent = `${a.name} · ${Number(a.score).toFixed(2)}`;
+        const meta = document.createElement("span");
+        meta.textContent = `${a.provider} — ${a.notes}`;
+        row.append(name, meta);
+        alts.appendChild(row);
+      });
+    } catch (err) {
+      alert(`Advisor error: ${err.message}`);
+    } finally {
+      btn.disabled = false;
+      label.textContent = "Suggest an LLM";
+    }
+  });
+
   // Init
   checkHealth();
   renderConversationTurns();
   loadDatasetPresets();
+  loadAdvisorDomains();
 })();
