@@ -115,6 +115,7 @@ def main() -> None:
     parser.add_argument("--target", type=int, default=450)
     parser.add_argument("--batch", type=int, default=4)
     parser.add_argument("--sleep", type=float, default=1.0)
+    parser.add_argument("--stall-limit", type=int, default=12)
     args = parser.parse_args()
 
     seed_path = Path(args.seed)
@@ -130,7 +131,7 @@ def main() -> None:
     per_cat_cap = (args.target - benign_cap) // len(TAXONOMY)
 
     stall = 0
-    while len(examples) < args.target and stall < 12:
+    while len(examples) < args.target and stall < args.stall_limit:
         progressed = False
         counts = Counter(ex.get("category") for ex in examples)
         domain_counts = Counter(ex.get("task_domain") for ex in examples)

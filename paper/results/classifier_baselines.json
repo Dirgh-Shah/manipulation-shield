@@ -626,7 +626,7 @@
       "n": 90,
       "accuracy": 0.9555555555555556,
       "macro_f1": 0.9536062737861838,
-      "mean_latency_ms": 0.0485,
+      "mean_latency_ms": 0.0477,
       "per_class": {
         "benign": {
           "precision": 1.0,
@@ -1249,7 +1249,7 @@
       "n": 90,
       "accuracy": 0.9222222222222223,
       "macro_f1": 0.9243436151173808,
-      "mean_latency_ms": 0.3409,
+      "mean_latency_ms": 0.3344,
       "per_class": {
         "benign": {
           "precision": 0.9310344827586207,

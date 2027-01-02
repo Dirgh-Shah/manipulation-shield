@@ -9,6 +9,9 @@ shield-env/
 data/*.jsonl
 data/*.json
 paper/splits/*.jsonl
+paper/splits_5k/*.jsonl
+paper/splits_5k/*.csv
+deberta-shield-5k/
 *.bin
 *.pt
 *.safetensors
